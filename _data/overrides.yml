@@ -1,0 +1,181 @@
+conf/pkc/DaiHKPY26:
+  selected: true
+  iacr: 36564
+conf/pkc/CaoLPWCH26:
+  selected: true
+  iacr: 36711
+journals/tches/TanZFPWH26:
+  selected: true
+  iacr: 37675
+conf/asiacrypt/YaoFPLH26:
+  selected: true
+  iacr: 37898
+conf/asiacrypt/ChenCWJPHHC26:
+  selected: true
+  iacr: 38055
+journals/tches/XuHPL26:
+  selected: true
+  iacr: 38134
+journals/tches/JiangPLCH25:
+  selected: true
+  iacr: 35241
+conf/pkc/PengCWHH24:
+  selected: true
+  iacr: 33747
+  corresponding:
+  - Rongmao Chen
+  - Debiao He
+journals/tches/ChenPDLH24:
+  selected: true
+  iacr: 34061
+  corresponding:
+  - Cong Peng
+  - Min Luo
+conf/asiacrypt/DaiHPYZ24:
+  selected: true
+  iacr: 34800
+conf/bdcloud/Qiao00WH23:
+  corresponding:
+  - Cong Peng
+conf/ispa/YuanLPL24:
+  badges:
+  - label: CCF C
+    level: c
+    source: https://www.ccf.org.cn/Academic_Evaluation/ARCH_DCP_SS/
+    basis: CCF 推荐国际学术会议和期刊目录
+conf/provsec/HuangLPH23:
+  selected: true
+  award: Best Student Paper
+  corresponding:
+  - Min Luo
+conf/icics/LiuLPH23:
+  badges:
+  - label: CCF C
+    level: c
+conf/sacrypt/Wei0B0H23:
+  selected: true
+  corresponding:
+  - Min Luo
+  - Debiao He
+conf/css/BaoHLPFL22:
+  selected: true
+  award: Best Paper
+  corresponding:
+  - Debiao He
+conf/eisa/LiuFP0H22:
+  selected: true
+  award: Best Paper
+  corresponding:
+  - Qi Feng
+conf/acns/WenPWLL21:
+  corresponding:
+  - Min Luo
+journals/iotj/QiaoPFLH24:
+  corresponding:
+  - Cong Peng
+  - Min Luo
+  badges:
+  - label: SCI 1区
+    level: a
+journals/iotj/LiuHBLP24:
+  corresponding:
+  - Debiao He
+  - Cong Peng
+  badges:
+  - label: SCI 1区
+    level: a
+journals/tiv/BaoHWLP24:
+  corresponding:
+  - Debiao He
+  - Cong Peng
+journals/tce/AnHPLW24:
+  corresponding:
+  - Debiao He
+  - Min Luo
+  badges:
+  - label: SCI 2区
+    level: b
+journals/taes/ChenHPLH24:
+  corresponding:
+  - Debiao He
+  - Min Luo
+journals/fcsc/ZhuHALP24:
+  corresponding:
+  - Debiao He
+journals/tetci/WangLFPH24:
+  corresponding:
+  - Min Luo
+  - Debiao He
+journals/jcsc/BaoLCPB24:
+  corresponding:
+  - Min Luo
+journals/tc/BaoHWPH23:
+  corresponding:
+  - Debiao He
+  - Cong Peng
+journals/iotj/ChenHKLP23:
+  corresponding:
+  - Debiao He
+  - Min Luo
+  badges:
+  - label: SCI 1区
+    level: a
+journals/iotj/BaoHWLP23:
+  corresponding:
+  - Debiao He
+  - Min Luo
+  badges:
+  - label: SCI 1区
+    level: a
+journals/jsa/AnHB0023:
+  corresponding:
+  - Debiao He
+journals/tecs/HuangHLPFH23:
+  badges:
+  - label: SCI 3区
+    level: c
+  - label: CCF B
+    level: b
+journals/tecs/LeiHPLLH23:
+  badges:
+  - label: SCI 3区
+    level: c
+  - label: CCF B
+    level: b
+journals/sj/FanHCPW23:
+  corresponding:
+  - Debiao He
+  - Lianhai Wang
+journals/sj/ZhengLZPF23:
+  corresponding:
+  - Min Luo
+  - Yunru Zhang
+journals/cybersecapplications/XuLPF23:
+  corresponding:
+  - Min Luo
+journals/iotj/PengLVHST22:
+  badges:
+  - label: SCI 1区
+    level: a
+journals/iotj/PengLWKH22:
+  badges:
+  - label: SCI 1区
+    level: a
+journals/iotj/PengL0CH21:
+  badges:
+  - label: SCI 1区
+    level: a
+journals/iotj/PengCOVH20:
+  badges:
+  - label: SCI 1区
+    level: a
+journals/istr/PengCZCH20:
+  badges:
+  - label: SCI 3区
+    level: c
+  - label: CCF B
+    level: b
+journals/tdsc/LiuHLWP25:
+  title: 'k-TEVS: A k-Times E-Voting Scheme on Blockchain With Supervision'
+journals/tmc/LiXPLLZ25:
+  title: 'EPREAR: An Efficient Attribute-Based Proxy Re-Encryption Scheme With Fast Revocation for Data Sharing in AIoT'

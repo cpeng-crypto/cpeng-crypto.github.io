@@ -6,5 +6,6 @@ if [ -n "${GEM_HOME:-}" ] && [ -x "$HOME/.rvm/rubies/$(basename "$GEM_HOME" | cu
   PATH="$HOME/.rvm/rubies/$(basename "$GEM_HOME" | cut -d@ -f1)/bin:$GEM_HOME/bin:$PATH"
   export PATH
 fi
+python3 scripts/sync_dblp.py
 bundle check >/dev/null 2>&1 || bundle install
 exec bundle exec jekyll serve --host 127.0.0.1 --port "${PORT:-4002}" "$@"

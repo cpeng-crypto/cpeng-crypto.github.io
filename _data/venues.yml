@@ -1,0 +1,408 @@
+PKC:
+  name: International Conference on Practice and Theory in Public Key Cryptography
+  category: Conference Papers
+  series:
+  - conf/pkc
+  badges:
+  - label: CCF B
+    level: b
+TCHES:
+  name: IACR Transactions on Cryptographic Hardware and Embedded Systems
+  category: Conference Papers
+  series:
+  - journals/tches
+  badges:
+  - label: CCF B
+    level: b
+ASIACRYPT:
+  name: Advances in Cryptology
+  category: Conference Papers
+  series:
+  - conf/asiacrypt
+  badges:
+  - label: CCF B
+    level: b
+Inscrypt:
+  name: International Conference on Information Security and Cryptology
+  category: Conference Papers
+  series:
+  - conf/cisc
+  badges:
+  - label: CCF C
+    level: c
+    source: https://www.ccf.org.cn/Academic_Evaluation/NIS/
+    basis: CCF 推荐国际学术会议和期刊目录
+ICICS:
+  name: International Conference on Information and Communications Security
+  category: Conference Papers
+  series:
+  - conf/icics
+  badges:
+  - label: CCF C
+    level: c
+    source: https://www.ccf.org.cn/Academic_Evaluation/NIS/
+    basis: CCF 推荐国际学术会议和期刊目录
+ISPA:
+  name: IEEE International Symposium on Parallel and Distributed Processing with Applications
+  category: Conference Papers
+  series:
+  - conf/bdcloud
+  - conf/ispa
+  badges:
+  - label: CCF C
+    level: c
+ISPEC:
+  name: International Conference on Information Security Practice and Experience
+  category: Conference Papers
+  series:
+  - conf/ispec
+ProvSec:
+  name: International Conference on Provable Security
+  category: Conference Papers
+  series:
+  - conf/provsec
+  badges:
+  - label: CACR C
+    level: c
+SAC:
+  name: International Conference on Selected Areas in Cryptography
+  category: Conference Papers
+  series:
+  - conf/sacrypt
+  badges:
+  - label: CCF C
+    level: c
+SecureComm:
+  name: International Conference on Security and Privacy in Communication Networks
+  category: Conference Papers
+  series:
+  - conf/securecomm
+  badges:
+  - label: CCF C
+    level: c
+    source: https://www.ccf.org.cn/Academic_Evaluation/NIS/
+    basis: CCF 推荐国际学术会议和期刊目录
+CSS:
+  name: International Symposium on Cyberspace Safety and Security
+  category: Conference Papers
+  series:
+  - conf/css
+EISA:
+  name: International Symposium on Emerging Information Security and Applications
+  category: Conference Papers
+  series:
+  - conf/eisa
+ACNS:
+  name: International Conference on Applied Cryptography and Network Security Workshops
+  category: Conference Papers
+  series:
+  - conf/acns
+  badges:
+  - label: CCF C
+    level: c
+CSUR:
+  name: ACM Computing Surveys
+  category: Journal Articles
+  series:
+  - journals/csur
+  badges:
+  - label: SCI 1区
+    level: a
+    source: https://www.ablesci.com/journal/detail?id=XDlLDL
+    basis: 中科院 2025 年大类分区
+INFORMATION:
+  name: Information
+  hidden: true
+  category: Journal Articles
+  series:
+  - journals/information
+  badges:
+  - label: ESCI 4区
+    level: d
+    source: https://journalcompass.com/journals/information-switzerland-20782489.html
+    basis: 中科院 2025 年大类分区
+IOTJ:
+  name: IEEE Internet of Things Journal
+  category: Journal Articles
+  series:
+  - journals/iotj
+  badges:
+  - label: SCI 2区
+    level: b
+    source: https://www.ablesci.com/journal/detail?id=rwxJ1p
+    basis: 中科院 2025 年大类分区
+  - label: CCF C
+    level: c
+    source: https://www.ccf.org.cn/Academic_Evaluation/CN/
+    basis: CCF 推荐国际学术会议和期刊目录
+TCE:
+  name: IEEE Transactions on Consumer Electronics
+  category: Journal Articles
+  series:
+  - journals/tce
+  badges:
+  - label: SCI 2区
+    level: b
+    source: https://www.ablesci.com/journal/detail?id=r0z115
+    basis: 中科院 2025 年大类分区
+TDSC:
+  name: IEEE Transactions on Dependable and Secure Computing
+  category: Journal Articles
+  series:
+  - journals/tdsc
+  badges:
+  - label: SCI 2区
+    level: b
+    source: https://www.ablesci.com/journal/detail?id=rRl3K5
+    basis: 中科院 2025 年大类分区
+  - label: CCF A
+    level: a
+    source: https://www.ccf.org.cn/Academic_Evaluation/NIS/
+    basis: CCF 推荐国际学术会议和期刊目录
+TIFS:
+  name: IEEE Transactions on Information Forensics and Security
+  category: Journal Articles
+  series:
+  - journals/tifs
+  badges:
+  - label: SCI 1区
+    level: a
+    source: https://www.ablesci.com/journal/detail?id=DaB1Xr
+    basis: 中科院 2025 年大类分区
+  - label: CCF A
+    level: a
+    source: https://www.ccf.org.cn/Academic_Evaluation/NIS/
+    basis: CCF 推荐国际学术会议和期刊目录
+CN:
+  name: Computer Networks
+  category: Journal Articles
+  series:
+  - journals/cn
+  badges:
+  - label: SCI 3区
+    level: c
+    source: https://www.ablesci.com/journal/detail?id=DXRRYp
+    basis: 中科院 2025 年大类分区
+  - label: CCF B
+    level: b
+    source: https://www.ccf.org.cn/Academic_Evaluation/CN/
+    basis: CCF 推荐国际学术会议和期刊目录
+TCC:
+  name: IEEE Transactions on Cloud Computing
+  category: Journal Articles
+  series:
+  - journals/tcc
+  badges:
+  - label: SCI 2区
+    level: b
+    source: https://www.ablesci.com/journal/detail?id=DXl81D
+    basis: 中科院 2025 年大类分区
+  - label: CCF C
+    level: c
+    source: https://www.ccf.org.cn/Academic_Evaluation/ARCH_DCP_SS/
+    basis: CCF 推荐国际学术会议和期刊目录
+TMC:
+  name: IEEE Transactions on Mobile Computing
+  category: Journal Articles
+  series:
+  - journals/tmc
+  badges:
+  - label: SCI 1区
+    level: a
+    source: https://www.ablesci.com/journal/detail?id=DXRA8p
+    basis: 中科院 2025 年大类分区
+  - label: CCF A
+    level: a
+    source: https://www.ccf.org.cn/Academic_Evaluation/CN/
+    basis: CCF 推荐国际学术会议和期刊目录
+TIV:
+  name: IEEE Transactions on Intelligent Vehicles (**TIV**)
+  category: Journal Articles
+  series:
+  - journals/tiv
+  badges:
+  - label: SCI 1区
+    level: a
+TAES:
+  name: IEEE Transactions on Aerospace and Electronic Systems (**TAES**)
+  category: Journal Articles
+  series:
+  - journals/taes
+  badges:
+  - label: SCI 2区
+    level: b
+FCSC:
+  name: Frontiers of Computer Science
+  category: Journal Articles
+  series:
+  - journals/fcsc
+  badges:
+  - label: SCI 3区
+    level: c
+  - label: CCF B
+    level: b
+TETCI:
+  name: IEEE Transactions on Emerging Topics in Computational Intelligence
+  category: Journal Articles
+  series:
+  - journals/tetci
+  badges:
+  - label: SCI 3区
+    level: c
+JCSC:
+  name: Journal of Circuits, Systems and Computers
+  category: Journal Articles
+  series:
+  - journals/jcsc
+  badges:
+  - label: SCI 3区
+    level: c
+ISTR:
+  name: Journal of Information Security and Applications
+  category: Journal Articles
+  series:
+  - journals/istr
+  badges:
+  - label: SCI 3区
+    level: c
+    source: https://www.ablesci.com/journal/detail?id=p36BWr
+    basis: 中科院 2025 年大类分区
+  - label: CCF C
+    level: c
+    source: https://www.ccf.org.cn/Academic_Evaluation/NIS/
+    basis: CCF 推荐国际学术会议和期刊目录
+TECS:
+  name: ACM Transactions on Embedded Computing Systems
+  category: Journal Articles
+  series:
+  - journals/tecs
+  badges:
+  - label: SCI 3区
+    level: c
+    source: https://www.ablesci.com/journal/detail?id=ZD4Erk
+    basis: 中科院 2025 年大类分区
+  - label: CCF B
+    level: b
+    source: https://www.ccf.org.cn/Academic_Evaluation/ARCH_DCP_SS/
+    basis: CCF 推荐国际学术会议和期刊目录
+TC:
+  name: IEEE Transactions on Computers (**TC**)
+  category: Journal Articles
+  series:
+  - journals/tc
+  badges:
+  - label: SCI 2区
+    level: b
+  - label: CCF A
+    level: a
+JSA:
+  name: Journal of Systems Architecture
+  category: Journal Articles
+  series:
+  - journals/jsa
+  badges:
+  - label: SCI 2区
+    level: b
+SJ:
+  name: IEEE Systems Journal
+  category: Journal Articles
+  series:
+  - journals/sj
+  badges:
+  - label: SCI 3区
+    level: c
+CYBERSECAPPLICATIONS:
+  name: Cyber Security and Applications
+  category: Journal Articles
+  series:
+  - journals/cybersecapplications
+HCC:
+  name: High-Confidence Computing
+  category: Journal Articles
+  series:
+  - journals/hcc
+OJCS:
+  name: IEEE Open Journal of the Communications Society
+  category: Journal Articles
+  series:
+  - journals/ojcs
+OJCOMPS:
+  name: IEEE Open Journal of the Computer Society
+  category: Journal Articles
+  series:
+  - journals/ojcomps
+Sustainable Cities and Society:
+  name: Sustainable Cities and Society
+  category: Journal Articles
+  badges:
+  - label: SCI 1区
+    level: a
+TVT:
+  name: IEEE Transactions on Vehicular Technology (TVT)
+  category: Journal Articles
+  series:
+  - journals/tvt
+  badges:
+  - label: SCI 2区
+    level: b
+Security and Communication Networks:
+  hidden: true  # 中信所 2022 年预警名单转载 https://muchong.com/t-16725876-1
+  name: Security and Communication Networks
+  category: Journal Articles
+Wireless Communications and Mobile Computing:
+  hidden: true  # 中信所 2022 年预警名单转载 https://muchong.com/t-16725876-1
+  name: Wireless Communications and Mobile Computing
+  category: Journal Articles
+TOIT:
+  name: ACM Transactions on Internet Technology (**TOIT**)
+  category: Journal Articles
+  series:
+  - journals/toit
+  badges:
+  - label: SCI 3区
+    level: c
+  - label: CCF B
+    level: b
+ITPRO:
+  name: IT Professional
+  category: Journal Articles
+  series:
+  - journals/itpro
+  badges:
+  - label: SCI 4区
+    level: d
+ITC:
+  name: Information Technology And Control
+  category: Journal Articles
+  series:
+  - journals/itc
+  badges:
+  - label: SCI 4区
+    level: d
+密码学报:
+  name: 密码学报
+  category: 中文论文
+  badges:
+  - label: CCF T2
+    level: b
+计算机研究与发展:
+  name: 计算机研究与发展
+  category: 中文论文
+  badges:
+  - label: CCF T1
+    level: a
+JSJKX:
+  name: 计算机科学
+  category: 中文论文
+  series:
+  - journals/jsjkx
+  badges:
+  - label: CCF T2
+    level: b
+    source: https://www.ccf.org.cn/ccftjgjxskwml/2025-04-08/841121.shtml
+    basis: CCF 计算领域高质量科技期刊分级目录
+CORR:
+  name: arXiv
+  category: Preprints
+  series:
+  - journals/corr

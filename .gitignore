@@ -6,3 +6,5 @@ vendor/
 local/
 Gemfile.lock
 .DS_Store
+
+__pycache__/

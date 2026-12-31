@@ -1,0 +1,36 @@
+<div class="activity-board">
+  {% assign columns = page.board | group_by: "column" %}
+  {% for column in columns %}
+    <div class="activity-column">
+      {% for group in column.items %}
+        <section>
+          <h2><span data-en>{{ group.title }}</span><span data-zh>{{ group.title_zh }}</span></h2>
+          {% for row in group.rows %}
+            <article>
+              <h3>
+                {% if row.url %}<a href="{{ row.url | escape }}">{{ row.label | escape }} <span aria-hidden="true">↗</span></a>{% else %}{{ row.label | escape }}{% endif %}
+              </h3>
+              {% if row.years %}
+                <div class="activity-years">
+                  {% assign editions = row.years | sort: 'year' | reverse %}
+                  {% for edition in editions %}
+                    {% if edition.url %}
+                      <a href="{{ edition.url | escape }}" aria-label="{{ row.label | escape }} {{ edition.year }}">{{ edition.year }}</a>
+                    {% else %}
+                      <span>{{ edition.year }}</span>
+                    {% endif %}
+                  {% endfor %}
+                </div>
+              {% endif %}
+              {% if row.name_zh %}
+                <p><span data-en>{{ row.name | escape }}</span><span data-zh>{{ row.name_zh | escape }}</span></p>
+              {% elsif row.name %}
+                <p>{{ row.name | escape }}</p>
+              {% endif %}
+            </article>
+          {% endfor %}
+        </section>
+      {% endfor %}
+    </div>
+  {% endfor %}
+</div>

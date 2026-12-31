@@ -1,21 +1,30 @@
-{% if include.selected %}
-{% assign papers = site.data.publications | where: "selected", true %}
-{% if papers.size > 0 %}
-<section id="selected-publications">
-  <div class="section-heading">
-    <h2><span data-en>Selected Publications</span><span data-zh>代表论文</span></h2>
-    <a href="{{ '/publications/' | relative_url }}"><span data-en>All publications</span><span data-zh>全部论文</span> →</a>
-  </div>
-  {% include paper-list.html papers=papers %}
-</section>
-{% endif %}
-{% else %}
 {% assign groups = site.data.publications | group_by: "category" %}
 <div class="paper-key">
   <span data-en>* Corresponding author · # Co-first author · <u>Advisee</u></span>
   <span data-zh>* 通讯作者 · # 共同第一作者 · <u>指导学生</u></span>
 </div>
-<div class="jump">
+<form id="paper-filters" hidden>
+  <div class="filter-fields">
+    <label><span data-en>Title, author or venue</span><span data-zh>标题、作者或会议期刊</span>
+      <input type="search" name="query" autocomplete="off">
+    </label>
+    <label><span data-en>Year</span><span data-zh>年份</span>
+      <select name="year"><option value="" data-en-label="All years" data-zh-label="全部年份">All years</option></select>
+    </label>
+    <button type="reset"><span data-en>Reset</span><span data-zh>重置</span></button>
+  </div>
+  <div class="filter-types">
+    <button type="button" value="" aria-pressed="true"><span data-en>All</span><span data-zh>全部</span> <span class="count"></span></button>
+    {% for group in groups %}
+      <button type="button" value="papers-{{ forloop.index }}" aria-pressed="false">{% include category-name.html %} <span class="count"></span></button>
+    {% endfor %}
+  </div>
+</form>
+<div id="paper-results" role="status" hidden>
+  <span data-en>Results</span><span data-zh>筛选结果</span> <strong></strong>
+  <span id="no-papers" hidden><span data-en>No matches. Try a different term or reset the filters.</span><span data-zh>没有匹配的论文，请更换关键词或重置筛选条件。</span></span>
+</div>
+<div class="jump" id="paper-jump">
 {% for group in groups %}
   <a href="#papers-{{ forloop.index }}">{% include category-name.html %} ({{ group.size }})</a>
 {% endfor %}
@@ -26,4 +35,4 @@
   {% include paper-list.html papers=group.items %}
 </section>
 {% endfor %}
-{% endif %}
+<script defer src="{{ '/assets/js/publications.js' | relative_url }}"></script>

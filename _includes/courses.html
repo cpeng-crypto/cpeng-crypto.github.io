@@ -1,0 +1,30 @@
+<div class="activity-board course-board">
+  {% for group in page.courses %}
+    <div class="activity-column">
+      <section>
+        <h2><span data-en>{{ group.title }}</span><span data-zh>{{ group.title_zh }}</span></h2>
+        {% for course in group.rows %}
+          <article>
+            <h3><span data-en>{{ course.name | escape }}</span><span data-zh>{{ course.name_zh | default: course.name | escape }}</span></h3>
+            {% if course.description or course.description_zh %}
+              <p><span data-en>{{ course.description | default: course.description_zh | escape }}</span><span data-zh>{{ course.description_zh | default: course.description | escape }}</span></p>
+            {% endif %}
+            <div class="activity-years">
+              {% assign years = course.terms | group_by: 'year' | sort: 'name' | reverse %}
+              {% assign seasons = 'Winter,Fall,Summer,Spring' | split: ',' %}
+              {% for year in years %}
+                {% for season in seasons %}
+                  {% assign terms = year.items | where: 'season', season %}
+                  {% for term in terms %}
+                    {% capture label %}<span data-en>{{ season }} {{ term.year }}</span><span data-zh>{{ term.year }} 年{{ season | replace: 'Spring', '春' | replace: 'Summer', '夏' | replace: 'Fall', '秋' | replace: 'Winter', '冬' }}季</span>{% endcapture %}
+                    {% if term.url %}<a href="{{ term.url | escape }}">{{ label }}</a>{% else %}<span>{{ label }}</span>{% endif %}
+                  {% endfor %}
+                {% endfor %}
+              {% endfor %}
+            </div>
+          </article>
+        {% endfor %}
+      </section>
+    </div>
+  {% endfor %}
+</div>

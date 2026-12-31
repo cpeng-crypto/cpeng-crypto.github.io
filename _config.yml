@@ -16,6 +16,6 @@ author:
   orcid: https://orcid.org/0000-0002-9958-3255
 
 include: [_pages]
-exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, local, vendor, bin, .bundle]
+exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, local, vendor, scripts, bin, .bundle]
 plugins: &plugins [jekyll-redirect-from, jekyll-sitemap, jekyll-seo-tag]
 whitelist: *plugins

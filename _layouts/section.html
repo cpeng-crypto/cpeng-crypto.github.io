@@ -12,6 +12,8 @@ layout: academic
     {% endif %}
   </div>
   {{ content }}
+  {% if page.courses %}{% include courses.html %}{% endif %}
+  {% if page.board %}{% include activity-board.html %}{% endif %}
   {% for group in page.sections %}
     <section class="records">
       <h2><span data-en>{{ group.title }}</span><span data-zh>{{ group.title_zh }}</span></h2>

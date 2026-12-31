@@ -1,0 +1,1454 @@
+<?xml version="1.0"?>
+<dblpperson name="Cong Peng 0005" pid="35/408-5" n="78">
+<person key="homepages/35/408-5" mdate="2025-01-10">
+<author pid="35/408-5">Cong Peng 0005</author>
+<note type="affiliation">Wuhan University, School of Cyber Science and Engineering, China</note>
+<url>https://orcid.org/0000-0002-9958-3255</url>
+<url>https://ieeexplore.ieee.org/author/37087090720</url>
+<url>https://www.wikidata.org/entity/Q130866496</url>
+</person>
+<homonyms n="7">
+<h f="p/Peng:Cong"><person publtype="disambiguation" key="homepages/35/408" mdate="2020-01-16">
+<author pid="35/408">Cong Peng</author>
+</person>
+</h>
+<h f="p/Peng_0001:Cong"><person key="homepages/35/408-1" mdate="2020-01-16">
+<author pid="35/408-1">Cong Peng 0001</author>
+<note type="affiliation">Nanjing University of Aeronautics and Astronautics, College of Automation Engineering, China</note>
+<url>https://orcid.org/0000-0001-9380-1410</url>
+</person>
+</h>
+<h f="p/Peng_0002:Cong"><person key="homepages/35/408-2" mdate="2020-05-12">
+<author pid="35/408-2">Cong Peng 0002</author>
+<note type="affiliation">Blekinge Institute of Technology, Department of Creative Technologies, Karlskrona, Sweden</note>
+<url>https://orcid.org/0000-0002-3127-7024</url>
+<url>https://www.wikidata.org/entity/Q90238460</url>
+</person>
+</h>
+<h f="p/Peng_0003:Cong"><person key="homepages/35/408-3" mdate="2020-01-16">
+<author pid="35/408-3">Cong Peng 0003</author>
+<note type="affiliation">Beihang University, State Key Laboratory of Virtual Reality Technology and Systems, Beijing, China</note>
+<url>https://orcid.org/0000-0002-5821-8753</url>
+</person>
+</h>
+<h f="p/Peng_0004:Cong"><person key="homepages/35/408-4" mdate="2020-05-12">
+<author pid="35/408-4">Cong Peng 0004</author>
+<note type="affiliation">Tongji University, School of Electronic Information Engineering, Shanghai, China</note>
+<note type="affiliation">Leiden University, Leiden Institute of Advanced Computer Science, Netherlands</note>
+<url>https://orcid.org/0000-0001-8070-9092</url>
+<url>https://www.wikidata.org/entity/Q93179169</url>
+</person>
+</h>
+<h f="p/Peng_0006:Cong"><person key="homepages/35/408-6" mdate="2024-02-20">
+<author pid="35/408-6">Cong Peng 0006</author>
+<note type="affiliation">University of Nevada, Department of Electrical and Biomedical Engineering, NV, USA</note>
+<url>https://orcid.org/0000-0002-2832-8193</url>
+</person>
+</h>
+<h f="p/Peng_0007:Cong"><person key="homepages/35/408-7" mdate="2024-02-20">
+<author pid="35/408-7">Cong Peng 0007</author>
+<note type="affiliation">Hong Kong University of Science and Technology, Department of Computer Science, Kowloon, Hong Kong</note>
+<note label="PhD 2007" type="affiliation">Tsinghua University, National Laboratory of Information and communication engineering, Beijing, China</note>
+</person>
+</h>
+</homonyms>
+<r><article key="journals/csur/LiuHBPN26" mdate="2026-06-25">
+<author orcid="0000-0003-1683-0255" pid="133/7112">Yulin Liu</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-2145-9713" pid="206/8665">Zijian Bao</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0001-7165-398X" pid="09/10764">Jianting Ning</author>
+<title>SoK: Signatures With Randomization Features.</title>
+<year>2026</year>
+<month>September</month>
+<pages>311:1-311:32</pages>
+<volume>58</volume>
+<journal>ACM Comput. Surv.</journal>
+<number>12</number>
+<ee type="oa">https://doi.org/10.1145/3806201</ee>
+<url>db/journals/csur/csur58.html#LiuHBPN26</url>
+<stream>streams/journals/csur</stream>
+</article>
+</r>
+<r><article key="journals/information/LanCLZLP26" mdate="2026-12-23">
+<author orcid="0009-0001-8406-8947" pid="317/6698">Jinghong Lan</author>
+<author pid="152/6215-4">Cen Chen 0004</author>
+<author pid="238/4578">Zhuo Lv</author>
+<author pid="389/7339">Qi Zou</author>
+<author pid="254/8808">Nuannuan Li</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>Hybrid Authentication with Post-Quantum Certificates for Distributed Communication Systems.</title>
+<year>2026</year>
+<pages>1221</pages>
+<volume>17</volume>
+<journal>Inf.</journal>
+<number>12</number>
+<ee type="oa">https://doi.org/10.3390/info17121221</ee>
+<url>db/journals/information/information17.html#LanCLZLP26</url>
+<stream>streams/journals/information</stream>
+</article>
+</r>
+<r><article key="journals/iotj/WangJP26" mdate="2026-08-31">
+<author orcid="0000-0002-1440-6955" pid="40/8493">Yahui Wang</author>
+<author orcid="0000-0003-4873-7258" pid="73/9555-2">Xiaoying Jia 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>Efficient and Provably Secure Heterogeneous Aggregated Signcryption Scheme for VANETs.</title>
+<year>2026</year>
+<month>sept1</month>
+<pages>40145-40157</pages>
+<volume>13</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>17</number>
+<ee>https://doi.org/10.1109/JIOT.2026.3710969</ee>
+<url>db/journals/iotj/iotj13.html#WangJP26</url>
+<stream>streams/journals/iotj</stream>
+</article>
+</r>
+<r><article key="journals/iotj/WangPJ26" mdate="2026-11-10">
+<author orcid="0000-0002-1440-6955" pid="40/8493">Yahui Wang</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0003-4873-7258" pid="73/9555-2">Xiaoying Jia 0002</author>
+<title>Efficient Certificateless Aggregated Signcryption Scheme With Dynamic Revocation for VANETs.</title>
+<year>2026</year>
+<month>nov1</month>
+<pages>49597-49611</pages>
+<volume>13</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>21</number>
+<ee>https://doi.org/10.1109/JIOT.2026.3725248</ee>
+<url>db/journals/iotj/iotj13.html#WangPJ26</url>
+<stream>streams/journals/iotj</stream>
+</article>
+</r>
+<r><article key="journals/tce/WangPZZ26" mdate="2026-11-24">
+<author pid="25/4764">Yibo Wang</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-8351-8766" pid="53/5613">Xiangyong Zeng</author>
+<author orcid="0009-0009-8531-6517" pid="41/8454">Shasha Zhang</author>
+<title>Identity-Based Multimodal Private Signatures and Their Applications in Anonymous Reputation Systems.</title>
+<year>2026</year>
+<month>November</month>
+<pages>9692-9704</pages>
+<volume>72</volume>
+<journal>IEEE Trans. Consumer Electron.</journal>
+<number>4</number>
+<ee>https://doi.org/10.1109/TCE.2026.3723567</ee>
+<url>db/journals/tce/tce72.html#WangPZZ26</url>
+<stream>streams/journals/tce</stream>
+</article>
+</r>
+<r><article key="journals/tches/TanZFPWH26" mdate="2026-11-22">
+<author orcid="0009-0009-1742-2799" pid="327/1320">Qingquan Tan</author>
+<author pid="344/5837">Chenkai Zeng</author>
+<author orcid="0000-0002-6927-7855" pid="77/6263">Qi Feng</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="30/6437">Weijia Wang</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>GPU-Accelerated DPF-Based Private Information Retrieval for Large-Scale Database.</title>
+<year>2026</year>
+<pages>933-957</pages>
+<volume>2026</volume>
+<journal>IACR Trans. Cryptogr. Hardw. Embed. Syst.</journal>
+<number>3</number>
+<ee>https://doi.org/10.46586/tches.v2026.i3.933-957</ee>
+<url>db/journals/tches/tches2026.html#TanZFPWH26</url>
+<stream>streams/journals/tches</stream>
+</article>
+</r>
+<r><article key="journals/tches/XuHPL26" mdate="2026-10-25">
+<author orcid="0000-0003-4816-3805" pid="277/8034">Runqing Xu</author>
+<author pid="87/7765">Debiao He</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<title>Hybrid Parallel SHA-3 and its Applications to Fiat-Shamir with Aborts Signatures.</title>
+<year>2026</year>
+<pages>679-704</pages>
+<volume>2026</volume>
+<journal>IACR Trans. Cryptogr. Hardw. Embed. Syst.</journal>
+<number>4</number>
+<ee>https://doi.org/10.46586/tches.v2026.i4.679-704</ee>
+<url>db/journals/tches/tches2026.html#XuHPL26</url>
+<stream>streams/journals/tches</stream>
+</article>
+</r>
+<r><article key="journals/tdsc/LiXGPS26" mdate="2026-03-25">
+<author orcid="0009-0004-9665-8882" pid="71/8042">Xiaoxiao Li</author>
+<author orcid="0000-0003-0472-5378" pid="06/2422-3">Yong Xie 0003</author>
+<author orcid="0000-0003-2629-7220" pid="20/7563-1">Chunpeng Ge 0001</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1867-0972" pid="03/8774-1">Meng Shen 0001</author>
+<title>ESVPH: Efficient Searchable and Verifiable Data Sharing Scheme With Partial Hidden Policy for IoT.</title>
+<year>2026</year>
+<month>March - April</month>
+<pages>3271-3284</pages>
+<volume>23</volume>
+<journal>IEEE Trans. Dependable Secur. Comput.</journal>
+<number>2</number>
+<ee>https://doi.org/10.1109/TDSC.2025.3634588</ee>
+<url>db/journals/tdsc/tdsc23.html#LiXGPS26</url>
+<stream>streams/journals/tdsc</stream>
+</article>
+</r>
+<r><article key="journals/tdsc/LiuHNBP26" mdate="2026-05-24">
+<author orcid="0000-0003-1683-0255" pid="133/7112">Yulin Liu</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0001-7165-398X" pid="09/10764">Jianting Ning</author>
+<author orcid="0000-0002-2145-9713" pid="206/8665">Zijian Bao</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>Attribute-Based Credentials With Verifiable Human Binding: Toward Compactness and Revocability.</title>
+<year>2026</year>
+<month>May - June</month>
+<pages>5672-5686</pages>
+<volume>23</volume>
+<journal>IEEE Trans. Dependable Secur. Comput.</journal>
+<number>3</number>
+<ee>https://doi.org/10.1109/TDSC.2026.3658312</ee>
+<url>db/journals/tdsc/tdsc23.html#LiuHNBP26</url>
+<stream>streams/journals/tdsc</stream>
+</article>
+</r>
+<r><article key="journals/tifs/LiuHFPL26" mdate="2026-07-02">
+<author orcid="0000-0003-1683-0255" pid="133/7112">Yulin Liu</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-6927-7855" pid="77/6263">Qi Feng</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<title>Threshold Issuance Selective Disclosure Credentials With Equivalence Class Signature.</title>
+<year>2026</year>
+<pages>5779-5793</pages>
+<volume>21</volume>
+<journal>IEEE Trans. Inf. Forensics Secur.</journal>
+<ee>https://doi.org/10.1109/TIFS.2026.3696205</ee>
+<url>db/journals/tifs/tifs21.html#LiuHFPL26</url>
+<stream>streams/journals/tifs</stream>
+</article>
+</r>
+<r><inproceedings key="conf/asiacrypt/ChenCWJPHHC26" mdate="2026-12-20">
+<author pid="58/9047">Jinrong Chen</author>
+<author pid="164/2718">Rongmao Chen</author>
+<author pid="17/221-55">Yi Wang 0055</author>
+<author pid="216/6316">Haodong Jiang</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="82/4944-1">Xinyi Huang 0001</author>
+<author pid="87/7765">Debiao He</author>
+<author pid="c/XiaofengChen1">Xiaofeng Chen 0001</author>
+<title>Tighter Proofs for PKE-to-KEM Transformations Under Average-Case Decryption Error and Without &#947;-Spread.</title>
+<booktitle>ASIACRYPT (2)</booktitle>
+<year>2026</year>
+<pages>3-35</pages>
+<crossref>conf/asiacrypt/2026-2</crossref>
+<ee>https://doi.org/10.1007/978-3-032-45153-8_1</ee>
+<url>db/conf/asiacrypt/asiacrypt2026-2.html#ChenCWJPHHC26</url>
+<stream>streams/conf/asiacrypt</stream>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/asiacrypt/YaoFPLH26" mdate="2026-12-20">
+<author pid="337/6333">Yusong Yao</author>
+<author pid="77/6263">Qi Feng</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author pid="87/7765">Debiao He</author>
+<title>Network-Agnostic VSS with Quadratic Communication in Computational Setting.</title>
+<booktitle>ASIACRYPT (9)</booktitle>
+<year>2026</year>
+<pages>515-547</pages>
+<crossref>conf/asiacrypt/2026-9</crossref>
+<ee>https://doi.org/10.1007/978-3-032-45186-6_18</ee>
+<url>db/conf/asiacrypt/asiacrypt2026-9.html#YaoFPLH26</url>
+<stream>streams/conf/asiacrypt</stream>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/pkc/DaiHKPY26" mdate="2026-09-02">
+<author pid="45/6861-3">Yu Dai 0003</author>
+<author pid="87/7765">Debiao He</author>
+<author pid="394/5334">Dimitri Koshelev</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="66/1682">Zhijian Yang</author>
+<title>Revisiting Subgroup Membership Testing on Pairing-Friendly Curves via the Tate Pairing.</title>
+<booktitle>PKC (3)</booktitle>
+<year>2026</year>
+<pages>92-120</pages>
+<crossref>conf/pkc/2026-3</crossref>
+<ee>https://doi.org/10.1007/978-3-032-26737-5_4</ee>
+<url>db/conf/pkc/pkc2026-3.html#DaiHKPY26</url>
+<stream>streams/conf/pkc</stream>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/pkc/CaoLPWCH26" mdate="2026-06-02">
+<author pid="393/5965">Yangzhou Cao</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-7456-2677" pid="17/221-55">Yi Wang 0055</author>
+<author orcid="0000-0002-5113-387X" pid="164/2718">Rongmao Chen</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>On the Preimage Leakage of Property-Preserving Hash.</title>
+<booktitle>PKC (4)</booktitle>
+<year>2026</year>
+<pages>401-430</pages>
+<crossref>conf/pkc/2026-4</crossref>
+<ee>https://doi.org/10.1007/978-3-032-26740-5_13</ee>
+<url>db/conf/pkc/pkc2026-4.html#CaoLPWCH26</url>
+<stream>streams/conf/pkc</stream>
+</inproceedings>
+</r>
+<r><article publtype="informal" key="journals/iacr/ChenCWJPHHC26" mdate="2026-03-22">
+<author pid="58/9047">Jinrong Chen</author>
+<author pid="164/2718">Rongmao Chen</author>
+<author pid="17/221-55">Yi Wang 0055</author>
+<author pid="216/6316">Haodong Jiang</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="82/4944-1">Xinyi Huang 0001</author>
+<author pid="87/7765">Debiao He</author>
+<author pid="c/XiaofengChen1">Xiaofeng Chen 0001</author>
+<title>Tighter Proofs for PKE-to-KEM Transformations under Average-Case Decryption Error and without &#947;-Spread.</title>
+<year>2026</year>
+<pages>468</pages>
+<volume>2026</volume>
+<journal>IACR Cryptol. ePrint Arch.</journal>
+<ee type="oa">https://eprint.iacr.org/2026/468</ee>
+<url>db/journals/iacr/iacr2026.html#ChenCWJPHHC26</url>
+<stream>streams/journals/iacr</stream>
+</article>
+</r>
+<r><article key="journals/cn/ZhouXPKHM25" mdate="2025-11-09">
+<author orcid="0009-0006-3392-3911" pid="419/0822">Pingchao Zhou</author>
+<author orcid="0000-0003-0472-5378" pid="06/2422-3">Yong Xie 0003</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="419/0733">Yazhe Kang</author>
+<author pid="87/7765">Debiao He</author>
+<author orcid="0009-0003-9218-9954" pid="419/0714">Tianhong Mu</author>
+<title>RLVP-FL: Robust and lightweight verifiable privacy-preserving federated learning scheme.</title>
+<pages>111747</pages>
+<year>2025</year>
+<volume>273</volume>
+<journal>Comput. Networks</journal>
+<ee>https://doi.org/10.1016/j.comnet.2025.111747</ee>
+<url>db/journals/cn/cn273.html#ZhouXPKHM25</url>
+<stream>streams/journals/cn</stream>
+</article>
+</r>
+<r><article key="journals/iotj/WangPJWZ25" mdate="2025-06-11">
+<author orcid="0000-0002-1440-6955" pid="40/8493">Yahui Wang</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0003-4873-7258" pid="73/9555-2">Xiaoying Jia 0002</author>
+<author orcid="0000-0002-0251-7105" pid="324/5245-1">Jiaming Wen 0001</author>
+<author orcid="0000-0002-4542-2173" pid="23/6185-14">Yuanyuan Zhang 0014</author>
+<title>Pairing-Free Blockchain-Assisted Certificateless Aggregation Signcryption Scheme for VANETs.</title>
+<pages>15545-15557</pages>
+<year>2025</year>
+<month>June</month>
+<volume>12</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>11</number>
+<ee>https://doi.org/10.1109/JIOT.2025.3528067</ee>
+<url>db/journals/iotj/iotj12.html#WangPJWZ25</url>
+<stream>streams/journals/iotj</stream>
+</article>
+</r>
+<r><article key="journals/iotj/BaiHYLP25" mdate="2025-08-09">
+<author orcid="0009-0001-4966-8453" pid="37/10304">Ye Bai</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-0366-7201" pid="148/4419-2">Zhichao Yang 0002</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>Efficient Module-Lattice-Based Certificateless Online/Offline Signcryption Scheme for Internet of Medical Things.</title>
+<pages>27350-27363</pages>
+<year>2025</year>
+<month>July</month>
+<volume>12</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>14</number>
+<ee>https://doi.org/10.1109/JIOT.2025.3562262</ee>
+<url>db/journals/iotj/iotj12.html#BaiHYLP25</url>
+<stream>streams/journals/iotj</stream>
+</article>
+</r>
+<r><article key="journals/tcc/XuPLFL25" mdate="2025-04-08">
+<author orcid="0009-0001-9159-3256" pid="58/9613">Jingru Xu</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author pid="96/4282">Rui Li</author>
+<author pid="280/7284">Jintao Fu</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<title>An Efficient Delegatable Order-Revealing Encryption Scheme for Multi-User Range Queries.</title>
+<pages>75-86</pages>
+<year>2025</year>
+<month>January - March</month>
+<volume>13</volume>
+<journal>IEEE Trans. Cloud Comput.</journal>
+<number>1</number>
+<ee>https://doi.org/10.1109/TCC.2024.3506614</ee>
+<url>db/journals/tcc/tcc13.html#XuPLFL25</url>
+<stream>streams/journals/tcc</stream>
+</article>
+</r>
+<r><article key="journals/tches/JiangPLCH25" mdate="2025-04-02">
+<author pid="57/3582">Rui Jiang</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author pid="164/2718">Rongmao Chen</author>
+<author pid="87/7765">Debiao He</author>
+<title>SimdMSM: SIMD-accelerated Multi-Scalar Multiplication Framework for zkSNARKs.</title>
+<pages>681-704</pages>
+<year>2025</year>
+<volume>2025</volume>
+<journal>IACR Trans. Cryptogr. Hardw. Embed. Syst.</journal>
+<number>2</number>
+<ee>https://doi.org/10.46586/tches.v2025.i2.681-704</ee>
+<url>db/journals/tches/tches2025.html#JiangPLCH25</url>
+<stream>streams/journals/tches</stream>
+</article>
+</r>
+<r><article key="journals/tdsc/LiuHLWP25" mdate="2025-08-17">
+<author orcid="0000-0002-7024-7856" pid="51/3710-368">Yang Liu 0368</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-5701-3465" pid="45/7487">Lianhai Wang</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>$k$k-TEVS: A $ k$k-Times E-Voting Scheme on Blockchain With Supervision.</title>
+<pages>2326-2337</pages>
+<year>2025</year>
+<month>May - June</month>
+<volume>22</volume>
+<journal>IEEE Trans. Dependable Secur. Comput.</journal>
+<number>3</number>
+<ee>https://doi.org/10.1109/TDSC.2024.3494837</ee>
+<url>db/journals/tdsc/tdsc22.html#LiuHLWP25</url>
+<stream>streams/journals/tdsc</stream>
+</article>
+</r>
+<r><article key="journals/tmc/LiXPLLZ25" mdate="2025-10-15">
+<author orcid="0009-0004-9665-8882" pid="71/8042">Xiaoxiao Li</author>
+<author orcid="0000-0003-0472-5378" pid="06/2422-3">Yong Xie 0003</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author pid="171/1087">Entao Luo</author>
+<author orcid="0000-0001-6619-554X" pid="63/6031-2">Xiong Li 0002</author>
+<author orcid="0000-0002-5641-7169" pid="91/3541-1">Zhili Zhou 0001</author>
+<title>EPREAR:An Efficient Attribute-Based Proxy Re-Encryption Scheme With Fast Revocation for Data Sharing in AIoT.</title>
+<pages>11005-11018</pages>
+<year>2025</year>
+<month>October</month>
+<volume>24</volume>
+<journal>IEEE Trans. Mob. Comput.</journal>
+<number>10</number>
+<ee>https://doi.org/10.1109/TMC.2025.3573288</ee>
+<url>db/journals/tmc/tmc24.html#LiXPLLZ25</url>
+<stream>streams/journals/tmc</stream>
+</article>
+</r>
+<r><inproceedings key="conf/cisc/ChenHBPL25" mdate="2026-01-30">
+<author pid="21/5521-30">Ying Chen 0030</author>
+<author pid="87/7765">Debiao He</author>
+<author pid="206/8665">Zijian Bao</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<title>A Framework for Efficient Enhanced Privacy ID from Group Actions.</title>
+<pages>42-61</pages>
+<year>2025</year>
+<booktitle>Inscrypt (3)</booktitle>
+<ee>https://doi.org/10.1007/978-981-95-6209-1_3</ee>
+<crossref>conf/cisc/2025-3</crossref>
+<url>db/conf/cisc/inscrypt2025-3.html#ChenHBPL25</url>
+<stream>streams/conf/cisc</stream>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/icics/BaiHYLP25" mdate="2025-10-30">
+<author pid="37/10304">Ye Bai</author>
+<author pid="87/7765">Debiao He</author>
+<author pid="148/4419-2">Zhichao Yang 0002</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<title>MDKG: Module-Lattice-Based Distributed Key Generation.</title>
+<pages>237-256</pages>
+<year>2025</year>
+<booktitle>ICICS (1)</booktitle>
+<ee>https://doi.org/10.1007/978-981-95-3540-8_13</ee>
+<crossref>conf/icics/2025-1</crossref>
+<url>db/conf/icics/icics2025-1.html#BaiHYLP25</url>
+<stream>streams/conf/icics</stream>
+</inproceedings>
+</r>
+<r><article publtype="informal" key="journals/corr/abs-2511-08296" mdate="2026-01-02">
+<author pid="382/0769">Xiwen Ren</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="87/7765">Debiao He</author>
+<title>Plaintext Structure Vulnerability: Robust Cipher Identification via a Distributional Randomness Fingerprint Feature Extractor.</title>
+<year>2025</year>
+<month>November</month>
+<volume>abs/2511.08296</volume>
+<journal>CoRR</journal>
+<ee type="oa">https://doi.org/10.48550/arXiv.2511.08296</ee>
+<url>db/journals/corr/corr2511.html#abs-2511-08296</url>
+<stream>streams/journals/corr</stream>
+</article>
+</r>
+<r><article key="journals/fcsc/ZhuHALP24" mdate="2026-12-11">
+<author pid="363/1860">Guocheng Zhu</author>
+<author pid="87/7765">Debiao He</author>
+<author pid="285/3767">Haoyang An</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>The governance technology for blockchain systems: a survey.</title>
+<pages>182813</pages>
+<year>2024</year>
+<month>April</month>
+<volume>18</volume>
+<journal>Frontiers Comput. Sci.</journal>
+<number>2</number>
+<ee type="oa">https://doi.org/10.1007/s11704-023-3113-x</ee>
+<url>db/journals/fcsc/fcsc18.html#ZhuHALP24</url>
+</article>
+</r>
+<r><article key="journals/iotj/LiuHBLP24" mdate="2024-09-08">
+<author orcid="0000-0003-1683-0255" pid="133/7112">Yulin Liu</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-2145-9713" pid="206/8665">Zijian Bao</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>PEACS: A Privacy-Enhancing and Accountable Car Sharing System.</title>
+<pages>16422-16435</pages>
+<year>2024</year>
+<month>May</month>
+<volume>11</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>9</number>
+<ee>https://doi.org/10.1109/JIOT.2024.3353458</ee>
+<url>db/journals/iotj/iotj11.html#LiuHBLP24</url>
+</article>
+</r>
+<r><article key="journals/iotj/QiaoPFLH24" mdate="2025-01-19">
+<author orcid="0009-0009-9537-7823" pid="285/3795">Hongyi Qiao</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-6927-7855" pid="77/6263">Qi Feng</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>Ciphertext Range Query Scheme Against Agent Transfer and Permission Extension Attacks for Cloud Computing.</title>
+<pages>17975-17988</pages>
+<year>2024</year>
+<month>May</month>
+<volume>11</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>10</number>
+<ee>https://doi.org/10.1109/JIOT.2024.3360141</ee>
+<ee>https://www.wikidata.org/entity/Q129102275</ee>
+<url>db/journals/iotj/iotj11.html#QiaoPFLH24</url>
+</article>
+</r>
+<r><article key="journals/istr/ZengHFPL24" mdate="2026-12-11">
+<author orcid="0009-0008-4201-5880" pid="344/5837">Chenkai Zeng</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author pid="77/6263">Qi Feng</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<title>The implementation of polynomial multiplication for lattice-based cryptography: A survey.</title>
+<pages>103782</pages>
+<year>2024</year>
+<volume>83</volume>
+<journal>J. Inf. Secur. Appl.</journal>
+<ee>https://doi.org/10.1016/j.jisa.2024.103782</ee>
+<url>db/journals/istr/istr83.html#ZengHFPL24</url>
+<stream>streams/journals/istr</stream>
+</article>
+</r>
+<r><article key="journals/istr/DengLYKHWP24" mdate="2026-12-12">
+<author orcid="0000-0002-4623-6241" pid="366/5513">Weichu Deng</author>
+<author pid="48/1097-2">Jin Li 0002</author>
+<author orcid="0000-0002-1493-9671" pid="158/3388">Hongyang Yan</author>
+<author pid="235/8728">Arthur Sandor Voundi Koe</author>
+<author orcid="0000-0001-7261-6398" pid="141/3868-1">Teng Huang 0001</author>
+<author orcid="0000-0001-5297-0293" pid="65/4872-1">Jianfeng Wang 0001</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>Self-sovereign identity management in ciphertext policy attribute based encryption for IoT protocols.</title>
+<pages>103885</pages>
+<year>2024</year>
+<volume>86</volume>
+<journal>J. Inf. Secur. Appl.</journal>
+<ee>https://doi.org/10.1016/j.jisa.2024.103885</ee>
+<url>db/journals/istr/istr86.html#DengLYKHWP24</url>
+<stream>streams/journals/istr</stream>
+</article>
+</r>
+<r><article key="journals/istr/LiPHFL24" mdate="2024-11-30">
+<author pid="173/5918">Mengze Li</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author pid="198/3054">Lingyan Han</author>
+<author pid="77/6263">Qi Feng</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<title>High-speed batch verification for discrete-logarithm-based signatures via Multi-Scalar Multiplication Algorithm.</title>
+<pages>103898</pages>
+<year>2024</year>
+<volume>87</volume>
+<journal>J. Inf. Secur. Appl.</journal>
+<ee>https://doi.org/10.1016/j.jisa.2024.103898</ee>
+<url>db/journals/istr/istr87.html#LiPHFL24</url>
+<stream>streams/journals/istr</stream>
+</article>
+</r>
+<r><article key="journals/jcsc/BaoLCPB24" mdate="2024-04-01">
+<author orcid="0009-0006-0916-6340" pid="300/9534">Jiabin Bao</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0009-0007-7454-1802" pid="00/9828">Yitao Chen</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-2145-9713" pid="206/8665">Zijian Bao</author>
+<title>A Certificateless Anonymous Authentication Scheme for VANETs Based on Ring Signature.</title>
+<year>2024</year>
+<month>February</month>
+<volume>33</volume>
+<journal>J. Circuits Syst. Comput.</journal>
+<number>3</number>
+<ee>https://doi.org/10.1142/s0218126624500531</ee>
+<url>db/journals/jcsc/jcsc33.html#BaoLCPB24</url>
+</article>
+</r>
+<r><article key="journals/taes/ChenHPLH24" mdate="2024-09-08">
+<author orcid="0000-0001-6533-3138" pid="24/1518-51">Xin Chen 0051</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0003-0070-1707" pid="82/4944-1">Xinyi Huang 0001</author>
+<title>A Secure and Effective Hierarchical Identity-Based Signature Scheme for ADS-B Systems.</title>
+<pages>5157-5168</pages>
+<year>2024</year>
+<month>August</month>
+<volume>60</volume>
+<journal>IEEE Trans. Aerosp. Electron. Syst.</journal>
+<number>4</number>
+<ee>https://doi.org/10.1109/TAES.2024.3386148</ee>
+<url>db/journals/taes/taes60.html#ChenHPLH24</url>
+<stream>streams/journals/taes</stream>
+</article>
+</r>
+<r><article key="journals/tce/AnHPLW24" mdate="2024-09-08">
+<author pid="285/3767">Haoyang An</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-5701-3465" pid="45/7487">Lianhai Wang</author>
+<title>Efficient Certificateless Online/Offline Signcryption Scheme Without Bilinear Pairing for Smart Home Consumer Electronics.</title>
+<pages>4005-4015</pages>
+<year>2024</year>
+<month>February</month>
+<volume>70</volume>
+<journal>IEEE Trans. Consumer Electron.</journal>
+<number>1</number>
+<ee>https://doi.org/10.1109/TCE.2023.3307697</ee>
+<url>db/journals/tce/tce70.html#AnHPLW24</url>
+</article>
+</r>
+<r><article key="journals/tches/ChenPDLH24" mdate="2026-09-02">
+<author pid="95/7441">Yutian Chen</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="45/6861-3">Yu Dai 0003</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author pid="87/7765">Debiao He</author>
+<title>Load-Balanced Parallel Implementation on GPUs for Multi-Scalar Multiplication Algorithm.</title>
+<pages>522-544</pages>
+<year>2024</year>
+<volume>2024</volume>
+<journal>IACR Trans. Cryptogr. Hardw. Embed. Syst.</journal>
+<number>2</number>
+<ee type="oa">https://doi.org/10.46586/tches.v2024.i2.522-544</ee>
+<url>db/journals/tches/tches2024.html#ChenPDLH24</url>
+</article>
+</r>
+<r><article key="journals/tecs/XuHLPZ24" mdate="2024-11-06">
+<author orcid="0000-0003-4816-3805" pid="277/8034">Runqing Xu</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-8351-8766" pid="53/5613">Xiangyong Zeng</author>
+<title>Optimizing Dilithium Implementation with AVX2/-512.</title>
+<pages>98:1-98:30</pages>
+<year>2024</year>
+<month>November</month>
+<volume>23</volume>
+<journal>ACM Trans. Embed. Comput. Syst.</journal>
+<number>6</number>
+<ee>https://doi.org/10.1145/3687309</ee>
+<url>db/journals/tecs/tecs23.html#XuHLPZ24</url>
+<stream>streams/journals/tecs</stream>
+</article>
+</r>
+<r><article key="journals/tetci/WangLFPH24" mdate="2024-09-08">
+<author pid="129/9848">Ruonan Wang</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-6927-7855" pid="77/6263">Qi Feng</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>Multi-Party Privacy-Preserving Faster R-CNN Framework for Object Detection.</title>
+<pages>956-967</pages>
+<year>2024</year>
+<month>February</month>
+<volume>8</volume>
+<journal>IEEE Trans. Emerg. Top. Comput. Intell.</journal>
+<number>1</number>
+<ee>https://doi.org/10.1109/TETCI.2023.3296502</ee>
+<url>db/journals/tetci/tetci8.html#WangLFPH24</url>
+</article>
+</r>
+<r><article key="journals/tiv/BaoHWLP24" mdate="2024-09-08">
+<author orcid="0000-0002-2145-9713" pid="206/8665">Zijian Bao</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0001-7254-6465" pid="73/4432">Huaqun Wang</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>BAP: A Blockchain-Assisted Privacy-Preserving Authentication Protocol With User-Controlled Data Linkability for VANETs.</title>
+<pages>4206-4220</pages>
+<year>2024</year>
+<month>February</month>
+<volume>9</volume>
+<journal>IEEE Trans. Intell. Veh.</journal>
+<number>2</number>
+<ee>https://doi.org/10.1109/TIV.2023.3307699</ee>
+<url>db/journals/tiv/tiv9.html#BaoHWLP24</url>
+</article>
+</r>
+<r><inproceedings key="conf/asiacrypt/DaiHPYZ24" mdate="2026-09-02">
+<author pid="45/6861-3">Yu Dai 0003</author>
+<author pid="87/7765">Debiao He</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="66/1682">Zhijian Yang</author>
+<author pid="32/1790">Chang-An Zhao</author>
+<title>Revisiting Pairing-Friendly Curves with Embedding Degrees 10 and 14.</title>
+<pages>454-485</pages>
+<year>2024</year>
+<booktitle>ASIACRYPT (2)</booktitle>
+<ee>https://doi.org/10.1007/978-981-96-0888-1_15</ee>
+<crossref>conf/asiacrypt/2024-2</crossref>
+<url>db/conf/asiacrypt/asiacrypt2024-2.html#DaiHPYZ24</url>
+<stream>streams/conf/asiacrypt</stream>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/cisc/JinPFL24" mdate="2025-06-11">
+<author pid="405/2196">Huixuan Jin</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author pid="280/7284">Jintao Fu</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<title>How to Construct Public Timeline for RSA-Formed Time-Lock Cryptography.</title>
+<pages>147-167</pages>
+<year>2024</year>
+<booktitle>Inscrypt (2)</booktitle>
+<ee>https://doi.org/10.1007/978-981-96-4734-7_8</ee>
+<crossref>conf/cisc/2024-2</crossref>
+<url>db/conf/cisc/inscrypt2024-2.html#JinPFL24</url>
+<stream>streams/conf/cisc</stream>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/ispa/YuanLPL24" mdate="2026-01-03">
+<author pid="399/6196">Zecheng Yuan</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="06/2123-3">Qin Liu 0003</author>
+<title>CMAE-MTC: A Contextual Masked AutoEncoder Based Multi-Level Traffic Classifier.</title>
+<pages>1108-1115</pages>
+<year>2024</year>
+<booktitle>ISPA</booktitle>
+<ee>https://doi.org/10.1109/ISPA63168.2024.00147</ee>
+<crossref>conf/ispa/2024</crossref>
+<url>db/conf/ispa/ispa2024.html#YuanLPL24</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/ispec/PengPYLL24" mdate="2024-11-30">
+<author orcid="0009-0000-6308-8634" pid="389/1590">Congrong Peng</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author pid="53/1878">Xiaolin Yang</author>
+<author pid="331/1867">Qingcai Luo</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<title>Isogeny-Based Password-Authenticated Key Exchange Based on Shuffle Algorithm.</title>
+<pages>112-132</pages>
+<year>2024</year>
+<booktitle>ISPEC</booktitle>
+<ee>https://doi.org/10.1007/978-981-97-9053-1_7</ee>
+<crossref>conf/ispec/2024</crossref>
+<url>db/conf/ispec/ispec2024.html#PengPYLL24</url>
+<stream>streams/conf/ispec</stream>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/pkc/PengCWHH24" mdate="2024-05-04">
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-5113-387X" pid="164/2718">Rongmao Chen</author>
+<author orcid="0000-0002-7456-2677" pid="17/221-55">Yi Wang 0055</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0003-0070-1707" pid="82/4944-1">Xinyi Huang 0001</author>
+<title>Parameter-Hiding Order-Revealing Encryption Without Pairings.</title>
+<pages>227-256</pages>
+<year>2024</year>
+<booktitle>Public Key Cryptography (4)</booktitle>
+<ee>https://doi.org/10.1007/978-3-031-57728-4_8</ee>
+<crossref>conf/pkc/2024-4</crossref>
+<url>db/conf/pkc/pkc2024-4.html#PengCWHH24</url>
+</inproceedings>
+</r>
+<r><article publtype="informal" key="journals/iacr/PengCWHH24" mdate="2024-07-23">
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="164/2718">Rongmao Chen</author>
+<author pid="17/221-55">Yi Wang 0055</author>
+<author pid="87/7765">Debiao He</author>
+<author pid="82/4944-1">Xinyi Huang 0001</author>
+<title>Parameter-Hiding Order-Revealing Encryption without Pairings.</title>
+<pages>434</pages>
+<year>2024</year>
+<volume>2024</volume>
+<journal>IACR Cryptol. ePrint Arch.</journal>
+<ee type="oa">https://eprint.iacr.org/2024/434</ee>
+<url>db/journals/iacr/iacr2024.html#PengCWHH24</url>
+</article>
+</r>
+<r><article publtype="informal" key="journals/iacr/DaiHKPY24" mdate="2026-09-02">
+<author pid="45/6861-3">Yu Dai 0003</author>
+<author pid="87/7765">Debiao He</author>
+<author pid="251/1442">Dmitrii I. Koshelev</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="66/1682">Zhijian Yang</author>
+<title>Revisiting subgroup membership testing on pairing-friendly curves via the Tate pairing.</title>
+<pages>1790</pages>
+<year>2024</year>
+<volume>2024</volume>
+<journal>IACR Cryptol. ePrint Arch.</journal>
+<ee type="oa">https://eprint.iacr.org/2024/1790</ee>
+<url>db/journals/iacr/iacr2024.html#DaiHKPY24</url>
+<stream>streams/journals/iacr</stream>
+</article>
+</r>
+<r><article key="journals/cybersecapplications/XuLPF23" mdate="2024-02-29">
+<author pid="66/4385">Zhiyan Xu</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="77/6263">Qi Feng</author>
+<title>Sanitizable signature scheme with privacy protection for electronic medical data sharing.</title>
+<pages>100018</pages>
+<year>2023</year>
+<month>December</month>
+<volume>1</volume>
+<journal>Cyber Secur. Appl.</journal>
+<ee type="oa">https://doi.org/10.1016/j.csa.2023.100018</ee>
+<url>db/journals/cybersecapplications/cybersecapplications1.html#XuLPF23</url>
+</article>
+</r>
+<r><article key="journals/hcc/ZouHBWLP23" mdate="2026-12-11">
+<author pid="273/4994">Jinglin Zou</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0009-0008-2670-0562" pid="43/7985">Sheng Bi</author>
+<author pid="66/521">Libing Wu</author>
+<author pid="70/1220-1">Zhe Liu 0001</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>A certificateless Multi-receiver Encryption scheme based on SM2 signature algorithm.</title>
+<year>2023</year>
+<pages>100103</pages>
+<volume>3</volume>
+<journal>High Confid. Comput.</journal>
+<number>1</number>
+<ee type="oa">https://doi.org/10.1016/j.hcc.2023.100103</ee>
+<url>db/journals/hcc/hcc3.html#ZouHBWLP23</url>
+<stream>streams/journals/hcc</stream>
+</article>
+</r>
+<r><article key="journals/iotj/ChenHKLP23" mdate="2024-08-23">
+<author pid="24/1518-51">Xin Chen 0051</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0001-6636-0533" pid="69/821">Muhammad Khurram Khan</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>A Secure Certificateless Signcryption Scheme Without Pairing for Internet of Medical Things.</title>
+<pages>9136-9147</pages>
+<year>2023</year>
+<month>May</month>
+<volume>10</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>10</number>
+<ee>https://doi.org/10.1109/JIOT.2022.3233180</ee>
+<url>db/journals/iotj/iotj10.html#ChenHKLP23</url>
+</article>
+</r>
+<r><article key="journals/iotj/BaoHWLP23" mdate="2023-12-10">
+<author orcid="0000-0002-2145-9713" pid="206/8665">Zijian Bao</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0001-7254-6465" pid="73/4432">Huaqun Wang</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>A Group Signature Scheme With Selective Linkability and Traceability for Blockchain-Based Data Sharing Systems in E-Health Services.</title>
+<pages>21115-21128</pages>
+<year>2023</year>
+<month>dec1</month>
+<volume>10</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>23</number>
+<ee>https://doi.org/10.1109/JIOT.2023.3284968</ee>
+<url>db/journals/iotj/iotj10.html#BaoHWLP23</url>
+</article>
+</r>
+<r><article key="journals/jsa/AnHB0023" mdate="2026-12-11">
+<author pid="285/3767">Haoyang An</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author pid="206/8665">Zijian Bao</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-8979-5094" pid="06/2123-3">Qin Liu 0003</author>
+<title>An identity-based dynamic group signature scheme for reputation evaluation systems.</title>
+<pages>102875</pages>
+<year>2023</year>
+<volume>139</volume>
+<journal>J. Syst. Archit.</journal>
+<ee>https://doi.org/10.1016/j.sysarc.2023.102875</ee>
+<url>db/journals/jsa/jsa139.html#AnHB0023</url>
+</article>
+</r>
+<r><article key="journals/ojcomps/ZhuHBLP23" mdate="2026-12-11">
+<author orcid="0009-0003-5187-5341" pid="59/10355">Xinjie Zhu</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author pid="206/8665">Zijian Bao</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>An Efficient Decentralized Identity Management System Based on Range Proof for Social Networks.</title>
+<pages>84-96</pages>
+<year>2023</year>
+<volume>4</volume>
+<journal>IEEE Open J. Comput. Soc.</journal>
+<ee>https://doi.org/10.1109/ojcs.2023.3258188</ee>
+<url>db/journals/ojcomps/ojcomps4.html#ZhuHBLP23</url>
+<stream>streams/journals/ojcomps</stream>
+</article>
+</r>
+<r><article key="journals/ojcomps/BaoHPLC23" mdate="2023-10-14">
+<author orcid="0000-0002-2145-9713" pid="206/8665">Zijian Bao</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0001-9208-5336" pid="c/KimKwangRaymondChoo">Kim-Kwang Raymond Choo</author>
+<title>An Identity-Based Adaptor Signature Scheme and its Applications in the Blockchain System.</title>
+<pages>231-242</pages>
+<year>2023</year>
+<volume>4</volume>
+<journal>IEEE Open J. Comput. Soc.</journal>
+<ee type="oa">https://doi.org/10.1109/OJCS.2023.3309836</ee>
+<url>db/journals/ojcomps/ojcomps4.html#BaoHPLC23</url>
+</article>
+</r>
+<r><article key="journals/ojcs/ZhuHBPL23" mdate="2023-11-28">
+<author orcid="0009-0003-5187-5341" pid="59/10355">Xinjie Zhu</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-2145-9713" pid="206/8665">Zijian Bao</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<title>Two-Party Adaptor Signature Scheme Based on IEEE P1363 Identity-Based Signature.</title>
+<pages>2717-2728</pages>
+<year>2023</year>
+<volume>4</volume>
+<journal>IEEE Open J. Commun. Soc.</journal>
+<ee type="oa">https://doi.org/10.1109/OJCOMS.2023.3325106</ee>
+<url>db/journals/ojcs/ojcs4.html#ZhuHBPL23</url>
+</article>
+</r>
+<r><article key="journals/sj/FanHCPW23" mdate="2023-07-13">
+<author pid="150/7324">Qing Fan</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0001-6432-4926" pid="21/5301-2">Jianhua Chen 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-5701-3465" pid="45/7487">Lianhai Wang</author>
+<title>Isoga: An Isogeny-Based Quantum-Resist Searchable Encryption Scheme Against Keyword Guessing Attacks.</title>
+<pages>2101-2112</pages>
+<year>2023</year>
+<month>June</month>
+<volume>17</volume>
+<journal>IEEE Syst. J.</journal>
+<number>2</number>
+<ee>https://doi.org/10.1109/JSYST.2022.3182788</ee>
+<url>db/journals/sj/sj17.html#FanHCPW23</url>
+</article>
+</r>
+<r><article key="journals/sj/ZhengLZPF23" mdate="2023-09-14">
+<author pid="355/6030">Hangcheng Zheng</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0003-2313-6560" pid="206/8976">Yunru Zhang</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-6927-7855" pid="77/6263">Qi Feng</author>
+<title>A Security-Enhanced Pairing-Free Certificateless Aggregate Signature for Vehicular Ad-Hoc Networks.</title>
+<pages>3822-3833</pages>
+<year>2023</year>
+<month>September</month>
+<volume>17</volume>
+<journal>IEEE Syst. J.</journal>
+<number>3</number>
+<ee>https://doi.org/10.1109/JSYST.2022.3220869</ee>
+<url>db/journals/sj/sj17.html#ZhengLZPF23</url>
+</article>
+</r>
+<r><article key="journals/tc/BaoHWPH23" mdate="2023-11-28">
+<author orcid="0000-0002-2145-9713" pid="206/8665">Zijian Bao</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0009-0002-6759-5566" pid="24/4105">Wei Wei</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0003-0070-1707" pid="82/4944-1">Xinyi Huang 0001</author>
+<title>LedgerMaze: An Efficient Privacy-Preserving Noninteractive Zero-Knowledge Scheme Over Account-Model Blockchain.</title>
+<pages>3489-3502</pages>
+<year>2023</year>
+<month>December</month>
+<volume>72</volume>
+<journal>IEEE Trans. Computers</journal>
+<number>12</number>
+<ee>https://doi.org/10.1109/TC.2023.3305748</ee>
+<url>db/journals/tc/tc72.html#BaoHWPH23</url>
+</article>
+</r>
+<r><article key="journals/tecs/HuangHLPFH23" mdate="2025-01-19">
+<author pid="158/7517">Xinyi Hu</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-6927-7855" pid="77/6263">Qi Feng</author>
+<author pid="82/4944-1">Xinyi Huang 0001</author>
+<title>High-Performance Implementation of the Identity-Based Signature Scheme in IEEE P1363 on GPU.</title>
+<pages>25:1-25:35</pages>
+<year>2023</year>
+<month>March</month>
+<volume>22</volume>
+<journal>ACM Trans. Embed. Comput. Syst.</journal>
+<number>2</number>
+<ee>https://doi.org/10.1145/3564784</ee>
+<ee>https://www.wikidata.org/entity/Q130957214</ee>
+<url>db/journals/tecs/tecs22.html#HuangHLPFH23</url>
+</article>
+</r>
+<r><article key="journals/tecs/LeiHPLLH23" mdate="2025-01-19">
+<author orcid="0009-0008-3047-0480" pid="358/3140">Douwei Lei</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0001-8578-2635" pid="70/1220-1">Zhe Liu 0001</author>
+<author orcid="0000-0003-0070-1707" pid="82/4944-1">Xinyi Huang 0001</author>
+<title>Faster Implementation of Ideal Lattice-Based Cryptography Using AVX512.</title>
+<pages>83:1-83:18</pages>
+<year>2023</year>
+<month>September</month>
+<volume>22</volume>
+<journal>ACM Trans. Embed. Comput. Syst.</journal>
+<number>5</number>
+<ee>https://doi.org/10.1145/3609223</ee>
+<ee>https://www.wikidata.org/entity/Q130986045</ee>
+<url>db/journals/tecs/tecs22.html#LeiHPLLH23</url>
+</article>
+</r>
+<r><inproceedings key="conf/bdcloud/Qiao00WH23" mdate="2024-04-18">
+<author pid="285/3795">Hongyi Qiao</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author pid="136/9857">Po Wu</author>
+<author pid="87/7765">Debiao He</author>
+<title>Power Grid Encrypted Data Range Filtering Scheme Based on Order-revealing Encryption.</title>
+<pages>715-723</pages>
+<year>2023</year>
+<booktitle>ISPA/BDCloud/SocialCom/SustainCom</booktitle>
+<ee>https://doi.org/10.1109/ISPA-BDCloud-SocialCom-SustainCom59178.2023.00126</ee>
+<crossref>conf/bdcloud/2023</crossref>
+<url>db/conf/bdcloud/bdcloud2023.html#Qiao00WH23</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/icics/LiuLPH23" mdate="2023-10-24">
+<author pid="128/6972">Sijia Liu</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="87/7765">Debiao He</author>
+<title>Block Ciphers Classification Based on Randomness Test Statistic Value via LightGBM.</title>
+<pages>35-50</pages>
+<year>2023</year>
+<booktitle>ICICS</booktitle>
+<ee>https://doi.org/10.1007/978-981-99-7356-9_3</ee>
+<crossref>conf/icics/2023</crossref>
+<url>db/conf/icics/icics2023.html#LiuLPH23</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/provsec/HuangLPH23" mdate="2023-11-09">
+<author orcid="0009-0000-4433-8714" pid="308/6540">Weihan Huang</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>FleS: A Compact and Parameter-Flexible Supersingular Isogeny Based Public Key Encryption Scheme.</title>
+<pages>290-308</pages>
+<year>2023</year>
+<booktitle>ProvSec</booktitle>
+<ee>https://doi.org/10.1007/978-3-031-45513-1_16</ee>
+<crossref>conf/provsec/2023</crossref>
+<url>db/conf/provsec/provsec2023.html#HuangLPH23</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/sacrypt/Wei0B0H23" mdate="2024-03-16">
+<author orcid="0000-0003-4130-9111" pid="24/4105">Wei Wei</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-2145-9713" pid="206/8665">Zijian Bao</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>Traceable Ring Signatures from Group Actions: Logarithmic, Flexible, and Quantum Resistant.</title>
+<pages>169-188</pages>
+<year>2023</year>
+<booktitle>SAC</booktitle>
+<ee>https://doi.org/10.1007/978-3-031-53368-6_9</ee>
+<crossref>conf/sacrypt/2023</crossref>
+<url>db/conf/sacrypt/sacrypt2023.html#Wei0B0H23</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/securecomm/Zong00H23" mdate="2025-04-08">
+<author pid="194/6780">Xin Zong</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="87/7765">Debiao He</author>
+<title>CUFT: Cuflow-Based Approach with Multi-headed Attention Mechanism for Encrypted Traffic Classification.</title>
+<pages>23-40</pages>
+<year>2023</year>
+<booktitle>SecureComm (1)</booktitle>
+<ee>https://doi.org/10.1007/978-3-031-64948-6_2</ee>
+<crossref>conf/securecomm/2023-1</crossref>
+<url>db/conf/securecomm/securecomm2023-1.html#Zong00H23</url>
+</inproceedings>
+</r>
+<r><article publtype="informal" key="journals/iacr/DaiHPYZ23" mdate="2026-09-02">
+<author pid="45/6861-3">Yu Dai 0003</author>
+<author pid="87/7765">Debiao He</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="66/1682">Zhijian Yang</author>
+<author pid="32/1790">Chang-An Zhao</author>
+<title>Revisiting Pairing-friendly Curves with Embedding Degrees 10 and 14.</title>
+<pages>1958</pages>
+<year>2023</year>
+<volume>2023</volume>
+<journal>IACR Cryptol. ePrint Arch.</journal>
+<ee type="oa">https://eprint.iacr.org/2023/1958</ee>
+<url>db/journals/iacr/iacr2023.html#DaiHPYZ23</url>
+</article>
+</r>
+<r><article key="journals/iotj/PengLWKH22" mdate="2023-08-28">
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0001-7254-6465" pid="73/4432">Huaqun Wang</author>
+<author orcid="0000-0001-6636-0533" pid="69/821">Muhammad Khurram Khan</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>An Efficient Privacy-Preserving Aggregation Scheme for Multidimensional Data in IoT.</title>
+<pages>589-600</pages>
+<year>2022</year>
+<volume>9</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>1</number>
+<ee>https://doi.org/10.1109/JIOT.2021.3083136</ee>
+<ee>https://www.wikidata.org/entity/Q114629362</ee>
+<url>db/journals/iotj/iotj9.html#PengLWKH22</url>
+</article>
+</r>
+<r><article key="journals/iotj/PengLVHST22" mdate="2023-07-06">
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0001-5451-8946" pid="173/6785">Pandi Vijayakumar</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0002-8868-8000" pid="135/3772">Omar Said</author>
+<author orcid="0000-0003-3439-6413" pid="167/0653">Amr Tolba</author>
+<title>Multifunctional and Multidimensional Secure Data Aggregation Scheme in WSNs.</title>
+<pages>2657-2668</pages>
+<year>2022</year>
+<volume>9</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>4</number>
+<ee>https://doi.org/10.1109/JIOT.2021.3077866</ee>
+<url>db/journals/iotj/iotj9.html#PengLVHST22</url>
+</article>
+</r>
+<r><article key="journals/tvt/Zhou0VPH22" mdate="2023-07-06">
+<author pid="59/2684">Xiaotong Zhou</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0001-5451-8946" pid="173/6785">Pandi Vijayakumar</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>Efficient Certificateless Conditional Privacy-Preserving Authentication for VANETs.</title>
+<pages>7863-7875</pages>
+<year>2022</year>
+<volume>71</volume>
+<journal>IEEE Trans. Veh. Technol.</journal>
+<number>7</number>
+<ee>https://doi.org/10.1109/TVT.2022.3169948</ee>
+<url>db/journals/tvt/tvt71.html#Zhou0VPH22</url>
+</article>
+</r>
+<r><inproceedings key="conf/css/BaoHLPFL22" mdate="2023-07-06">
+<author orcid="0000-0002-2145-9713" pid="206/8665">Zijian Bao</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author orcid="0000-0003-1683-0255" pid="133/7112">Yulin Liu</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-6927-7855" pid="77/6263">Qi Feng</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<title>Quartet: A Logarithmic Size Linkable Ring Signature Scheme from DualRing.</title>
+<pages>56-70</pages>
+<year>2022</year>
+<booktitle>CSS</booktitle>
+<ee>https://doi.org/10.1007/978-3-031-18067-5_5</ee>
+<crossref>conf/css/2022</crossref>
+<url>db/conf/css/css2022.html#BaoHLPFL22</url>
+</inproceedings>
+</r>
+<r><inproceedings key="conf/eisa/LiuFP0H22" mdate="2025-08-17">
+<author orcid="0000-0002-7024-7856" pid="51/3710-368">Yang Liu 0368</author>
+<author orcid="0000-0002-6927-7855" pid="77/6263">Qi Feng</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>Asymmetric Secure Multi-party Signing Protocol for the Identity-Based Signature Scheme in the IEEE P1363 Standard for Public Key Cryptography.</title>
+<pages>1-20</pages>
+<year>2022</year>
+<booktitle>EISA</booktitle>
+<ee>https://doi.org/10.1007/978-3-031-23098-1_1</ee>
+<crossref>conf/eisa/2022</crossref>
+<url>db/conf/eisa/eisa2022.html#LiuFP0H22</url>
+</inproceedings>
+</r>
+<r><article key="journals/iotj/PengL0CH21" mdate="2023-07-06">
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-1819-9332" pid="10/3621-2">Min Luo 0002</author>
+<author orcid="0000-0003-3659-7673" pid="53/2189-73">Li Li 0073</author>
+<author orcid="0000-0001-9208-5336" pid="c/KimKwangRaymondChoo">Kim-Kwang Raymond Choo</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>Efficient Certificateless Online/Offline Signature Scheme for Wireless Body Area Networks.</title>
+<pages>14287-14298</pages>
+<year>2021</year>
+<volume>8</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>18</number>
+<ee>https://doi.org/10.1109/JIOT.2021.3068364</ee>
+<url>db/journals/iotj/iotj8.html#PengL0CH21</url>
+</article>
+</r>
+<r><article key="journals/toit/PengCVKH21" mdate="2025-01-19">
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author pid="21/5301-2">Jianhua Chen 0002</author>
+<author pid="173/6785">Pandi Vijayakumar</author>
+<author orcid="0000-0002-3020-3947" pid="04/8395">Neeraj Kumar 0001</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>Efficient Distributed Decryption Scheme for IoT Gateway-based Applications.</title>
+<pages>19:1-19:23</pages>
+<year>2021</year>
+<volume>21</volume>
+<journal>ACM Trans. Internet Techn.</journal>
+<number>1</number>
+<ee>https://doi.org/10.1145/3414475</ee>
+<ee>https://www.wikidata.org/entity/Q130866497</ee>
+<url>db/journals/toit/toit21.html#PengCVKH21</url>
+</article>
+</r>
+<r><article key="journals/toit/PengHCKK21" mdate="2023-09-30">
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<author pid="21/5301-2">Jianhua Chen 0002</author>
+<author orcid="0000-0002-3020-3947" pid="04/8395">Neeraj Kumar 0001</author>
+<author orcid="0000-0001-6636-0533" pid="69/821">Muhammad Khurram Khan</author>
+<title>EPRT: An Efficient Privacy-Preserving Medical Service Recommendation and Trust Discovery Scheme for eHealth System.</title>
+<pages>61:1-61:24</pages>
+<year>2021</year>
+<volume>21</volume>
+<journal>ACM Trans. Internet Techn.</journal>
+<number>3</number>
+<ee>https://doi.org/10.1145/3397678</ee>
+<url>db/journals/toit/toit21.html#PengHCKK21</url>
+</article>
+</r>
+<r><inproceedings key="conf/acns/WenPWLL21" mdate="2026-12-11">
+<author pid="284/6319">Yihong Wen</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author pid="65/7762">Shicheng Wang</author>
+<author pid="53/2189-73">Li Li 0073</author>
+<author pid="10/3621-2">Min Luo 0002</author>
+<title>An Identity-Based Blind Signature Scheme with Message Recovery from Pairings.</title>
+<pages>42-55</pages>
+<year>2021</year>
+<booktitle>ACNS Workshops</booktitle>
+<ee>https://doi.org/10.1007/978-3-030-81645-2_4</ee>
+<crossref>conf/acns/2021w</crossref>
+<url>db/conf/acns/acns2021w.html#WenPWLL21</url>
+</inproceedings>
+</r>
+<r><article key="journals/iotj/PengCOVH20" mdate="2026-12-11">
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author pid="21/5301-2">Jianhua Chen 0002</author>
+<author orcid="0000-0002-1569-9657" pid="91/2882">Mohammad S. Obaidat</author>
+<author orcid="0000-0001-5451-8946" pid="173/6785">Pandi Vijayakumar</author>
+<author orcid="0000-0002-2446-7436" pid="87/7765">Debiao He</author>
+<title>Efficient and Provably Secure Multireceiver Signcryption Scheme for Multicast Communication in Edge Computing.</title>
+<pages>6056-6068</pages>
+<year>2020</year>
+<volume>7</volume>
+<journal>IEEE Internet Things J.</journal>
+<number>7</number>
+<ee>https://doi.org/10.1109/JIOT.2019.2949708</ee>
+<url>db/journals/iotj/iotj7.html#PengCOVH20</url>
+</article>
+</r>
+<r><article key="journals/istr/PengCZCH20" mdate="2026-12-11">
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author pid="21/5301-2">Jianhua Chen 0002</author>
+<author pid="56/6786-2">Lu Zhou 0002</author>
+<author orcid="0000-0001-9208-5336" pid="c/KimKwangRaymondChoo">Kim-Kwang Raymond Choo</author>
+<author pid="87/7765">Debiao He</author>
+<title>CsiIBS: A post-quantum identity-based signature scheme based on isogenies.</title>
+<pages>102504</pages>
+<year>2020</year>
+<volume>54</volume>
+<journal>J. Inf. Secur. Appl.</journal>
+<ee>https://doi.org/10.1016/j.jisa.2020.102504</ee>
+<url>db/journals/istr/istr54.html#PengCZCH20</url>
+</article>
+</r>
+<r><article key="journals/itpro/PengCZH19" mdate="2026-12-11">
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<author pid="21/5301-2">Jianhua Chen 0002</author>
+<author pid="50/2675">Sherali Zeadally</author>
+<author pid="87/7765">Debiao He</author>
+<title>Isogeny-Based Cryptography: A Promising Post-Quantum Technique.</title>
+<pages>27-32</pages>
+<year>2019</year>
+<volume>21</volume>
+<journal>IT Prof.</journal>
+<number>6</number>
+<ee>https://doi.org/10.1109/MITP.2019.2943136</ee>
+<url>db/journals/itpro/itpro21.html#PengCZH19</url>
+</article>
+</r>
+<r><article key="journals/jsjkx/DuCQPF19" mdate="2024-08-02">
+<author pid="260/1298">Haorui Du</author>
+<author pid="21/5301-2">Jianhua Chen 0002</author>
+<author pid="209/2036">Mingping Qi</author>
+<author pid="35/408-5">Cong Peng 0005</author>
+<author pid="150/7324">Qing Fan</author>
+<title>&#19968;&#20010;&#21069;&#21521;&#23433;&#20840;&#30340;&#22522;&#20110;RSA&#30340;&#22810;&#26381;&#21153;&#22120;&#30340;&#35748;&#35777;&#21327;&#35758; (Forward-secure RSA-based Multi-server Authentication Protocol).</title>
+<pages>409-413</pages>
+<year>2019</year>
+<volume>46</volume>
+<journal>&#35745;&#31639;&#26426;&#31185;&#23398;</journal>
+<number>11A</number>
+<ee type="oa">http://www.jsjkx.com/CN/Y2019/V46/I11A/409</ee>
+<ee type="oa">http://www.jsjkx.com/EN/Y2019/V46/I11A/409</ee>
+<url>db/journals/jsjkx/jsjkx46.html#DuCQPF19</url>
+</article>
+</r>
+<r><article key="journals/itc/ZhangCHP14" mdate="2026-12-11">
+<author pid="23/6185-14">Yuanyuan Zhang 0014</author>
+<author pid="21/5301-2">Jianhua Chen 0002</author>
+<author pid="132/2814">Baojun Huang</author>
+<author orcid="0000-0002-9958-3255" pid="35/408-5">Cong Peng 0005</author>
+<title>An Efficient Password Authentication Scheme Using Smart Card Based on Elliptic Curve Cryptography.</title>
+<pages>390-401</pages>
+<year>2014</year>
+<volume>43</volume>
+<journal>Inf. Technol. Control.</journal>
+<number>4</number>
+<ee type="oa">https://doi.org/10.5755/j01.itc.43.4.6579</ee>
+<ee>https://www.wikidata.org/entity/Q114570147</ee>
+<url>db/journals/itc/itc43.html#ZhangCHP14</url>
+</article>
+</r>
+<coauthors n="111" nc="1">
+<co c="0"><na f="a/An:Haoyang" pid="285/3767">Haoyang An</na></co>
+<co c="0"><na f="b/Bai:Ye" pid="37/10304">Ye Bai</na></co>
+<co c="0"><na f="b/Bao:Jiabin" pid="300/9534">Jiabin Bao</na></co>
+<co c="0"><na f="b/Bao:Zijian" pid="206/8665">Zijian Bao</na></co>
+<co c="0"><na f="b/Bi:Sheng" pid="43/7985">Sheng Bi</na></co>
+<co c="0"><na f="c/Cao:Yangzhou" pid="393/5965">Yangzhou Cao</na></co>
+<co c="0"><na f="c/Chen_0004:Cen" pid="152/6215-4">Cen Chen 0004</na></co>
+<co c="0"><na f="c/Chen_0002:Jianhua" pid="21/5301-2">Jianhua Chen 0002</na></co>
+<co c="0"><na f="c/Chen:Jinrong" pid="58/9047">Jinrong Chen</na></co>
+<co c="0"><na f="c/Chen:Rongmao" pid="164/2718">Rongmao Chen</na></co>
+<co c="0"><na f="c/Chen_0001:Xiaofeng" pid="c/XiaofengChen1">Xiaofeng Chen 0001</na></co>
+<co c="0"><na f="c/Chen_0051:Xin" pid="24/1518-51">Xin Chen 0051</na></co>
+<co c="0"><na f="c/Chen_0030:Ying" pid="21/5521-30">Ying Chen 0030</na></co>
+<co c="0"><na f="c/Chen:Yitao" pid="00/9828">Yitao Chen</na></co>
+<co c="0"><na f="c/Chen:Yutian" pid="95/7441">Yutian Chen</na></co>
+<co c="0"><na f="c/Choo:Kim=Kwang_Raymond" pid="c/KimKwangRaymondChoo">Kim-Kwang Raymond Choo</na></co>
+<co c="0"><na f="d/Dai_0003:Yu" pid="45/6861-3">Yu Dai 0003</na></co>
+<co c="0"><na f="d/Deng:Weichu" pid="366/5513">Weichu Deng</na></co>
+<co c="0"><na f="d/Du:Haorui" pid="260/1298">Haorui Du</na></co>
+<co c="0"><na f="f/Fan:Qing" pid="150/7324">Qing Fan</na></co>
+<co c="0"><na f="f/Feng:Qi" pid="77/6263">Qi Feng</na></co>
+<co c="0"><na f="f/Fu:Jintao" pid="280/7284">Jintao Fu</na></co>
+<co c="0"><na f="g/Ge_0001:Chunpeng" pid="20/7563-1">Chunpeng Ge 0001</na></co>
+<co c="0"><na f="h/Han:Lingyan" pid="198/3054">Lingyan Han</na></co>
+<co c="0"><na f="h/He:Debiao" pid="87/7765">Debiao He</na></co>
+<co c="0"><na f="h/Hu:Xinyi" pid="158/7517">Xinyi Hu</na></co>
+<co c="0"><na f="h/Huang:Baojun" pid="132/2814">Baojun Huang</na></co>
+<co c="0"><na f="h/Huang_0001:Teng" pid="141/3868-1">Teng Huang 0001</na></co>
+<co c="0"><na f="h/Huang:Weihan" pid="308/6540">Weihan Huang</na></co>
+<co c="0"><na f="h/Huang_0001:Xinyi" pid="82/4944-1">Xinyi Huang 0001</na></co>
+<co c="0"><na f="j/Jia_0002:Xiaoying" pid="73/9555-2">Xiaoying Jia 0002</na></co>
+<co c="0"><na f="j/Jiang:Haodong" pid="216/6316">Haodong Jiang</na></co>
+<co c="0"><na f="j/Jiang:Rui" pid="57/3582">Rui Jiang</na></co>
+<co c="0"><na f="j/Jin:Huixuan" pid="405/2196">Huixuan Jin</na></co>
+<co c="0"><na f="k/Kang:Yazhe" pid="419/0733">Yazhe Kang</na></co>
+<co c="0"><na f="k/Khan:Muhammad_Khurram" pid="69/821">Muhammad Khurram Khan</na></co>
+<co c="0"><na f="k/Koe:Arthur_Sandor_Voundi" pid="235/8728">Arthur Sandor Voundi Koe</na></co>
+<co c="0"><na f="k/Koshelev:Dimitri" pid="394/5334">Dimitri Koshelev</na></co>
+<co c="0"><na f="k/Koshelev:Dmitrii_I=" pid="251/1442">Dmitrii I. Koshelev</na></co>
+<co c="0"><na f="k/Kumar_0001:Neeraj" pid="04/8395">Neeraj Kumar 0001</na></co>
+<co c="0"><na f="l/Lan:Jinghong" pid="317/6698">Jinghong Lan</na></co>
+<co c="0"><na f="l/Lei:Douwei" pid="358/3140">Douwei Lei</na></co>
+<co c="0"><na f="l/Li_0002:Jin" pid="48/1097-2">Jin Li 0002</na></co>
+<co c="0"><na f="l/Li_0073:Li" pid="53/2189-73">Li Li 0073</na></co>
+<co c="0"><na f="l/Li:Mengze" pid="173/5918">Mengze Li</na></co>
+<co c="0"><na f="l/Li:Nuannuan" pid="254/8808">Nuannuan Li</na></co>
+<co c="0"><na f="l/Li:Rui" pid="96/4282">Rui Li</na></co>
+<co c="0"><na f="l/Li:Xiaoxiao" pid="71/8042">Xiaoxiao Li</na></co>
+<co c="0"><na f="l/Li_0002:Xiong" pid="63/6031-2">Xiong Li 0002</na></co>
+<co c="0"><na f="l/Liu_0003:Qin" pid="06/2123-3">Qin Liu 0003</na></co>
+<co c="0"><na f="l/Liu:Sijia" pid="128/6972">Sijia Liu</na></co>
+<co c="0"><na f="l/Liu_0368:Yang" pid="51/3710-368">Yang Liu 0368</na></co>
+<co c="0"><na f="l/Liu:Yulin" pid="133/7112">Yulin Liu</na></co>
+<co c="0"><na f="l/Liu_0001:Zhe" pid="70/1220-1">Zhe Liu 0001</na></co>
+<co c="0"><na f="l/Luo:Entao" pid="171/1087">Entao Luo</na></co>
+<co c="0"><na f="l/Luo_0002:Min" pid="10/3621-2">Min Luo 0002</na></co>
+<co c="0"><na f="l/Luo:Qingcai" pid="331/1867">Qingcai Luo</na></co>
+<co c="0"><na f="l/Lv:Zhuo" pid="238/4578">Zhuo Lv</na></co>
+<co c="0"><na f="m/Mu:Tianhong" pid="419/0714">Tianhong Mu</na></co>
+<co c="0"><na f="n/Ning:Jianting" pid="09/10764">Jianting Ning</na></co>
+<co c="0"><na f="o/Obaidat:Mohammad_S=" pid="91/2882">Mohammad S. Obaidat</na></co>
+<co c="0"><na f="p/Peng:Congrong" pid="389/1590">Congrong Peng</na></co>
+<co c="0"><na f="q/Qi:Mingping" pid="209/2036">Mingping Qi</na></co>
+<co c="0"><na f="q/Qiao:Hongyi" pid="285/3795">Hongyi Qiao</na></co>
+<co c="0"><na f="r/Ren:Xiwen" pid="382/0769">Xiwen Ren</na></co>
+<co c="0"><na f="s/Said:Omar" pid="135/3772">Omar Said</na></co>
+<co c="0"><na f="s/Shen_0001:Meng" pid="03/8774-1">Meng Shen 0001</na></co>
+<co c="0"><na f="t/Tan:Qingquan" pid="327/1320">Qingquan Tan</na></co>
+<co c="0"><na f="t/Tolba:Amr" pid="167/0653">Amr Tolba</na></co>
+<co c="0"><na f="v/Vijayakumar:Pandi" pid="173/6785">Pandi Vijayakumar</na></co>
+<co c="0"><na f="w/Wang:Huaqun" pid="73/4432">Huaqun Wang</na></co>
+<co c="0"><na f="w/Wang_0001:Jianfeng" pid="65/4872-1">Jianfeng Wang 0001</na></co>
+<co c="0"><na f="w/Wang:Lianhai" pid="45/7487">Lianhai Wang</na></co>
+<co c="0"><na f="w/Wang:Ruonan" pid="129/9848">Ruonan Wang</na></co>
+<co c="0"><na f="w/Wang:Shicheng" pid="65/7762">Shicheng Wang</na></co>
+<co c="0"><na f="w/Wang:Weijia" pid="30/6437">Weijia Wang</na></co>
+<co c="0"><na f="w/Wang:Yahui" pid="40/8493">Yahui Wang</na></co>
+<co c="0"><na f="w/Wang_0055:Yi" pid="17/221-55">Yi Wang 0055</na></co>
+<co c="0"><na f="w/Wang:Yibo" pid="25/4764">Yibo Wang</na></co>
+<co c="0"><na f="w/Wei:Wei" pid="24/4105">Wei Wei</na></co>
+<co c="0"><na f="w/Wen_0001:Jiaming" pid="324/5245-1">Jiaming Wen 0001</na></co>
+<co c="0"><na f="w/Wen:Yihong" pid="284/6319">Yihong Wen</na></co>
+<co c="0"><na f="w/Wu:Libing" pid="66/521">Libing Wu</na></co>
+<co c="0"><na f="w/Wu:Po" pid="136/9857">Po Wu</na></co>
+<co c="0"><na f="x/Xie_0003:Yong" pid="06/2422-3">Yong Xie 0003</na></co>
+<co c="0"><na f="x/Xu:Jingru" pid="58/9613">Jingru Xu</na></co>
+<co c="0"><na f="x/Xu:Runqing" pid="277/8034">Runqing Xu</na></co>
+<co c="0"><na f="x/Xu:Zhiyan" pid="66/4385">Zhiyan Xu</na></co>
+<co c="0"><na f="y/Yan:Hongyang" pid="158/3388">Hongyang Yan</na></co>
+<co c="0"><na f="y/Yang:Xiaolin" pid="53/1878">Xiaolin Yang</na></co>
+<co c="0"><na f="y/Yang_0002:Zhichao" pid="148/4419-2">Zhichao Yang 0002</na></co>
+<co c="0"><na f="y/Yang:Zhijian" pid="66/1682">Zhijian Yang</na></co>
+<co c="0"><na f="y/Yao:Yusong" pid="337/6333">Yusong Yao</na></co>
+<co c="0"><na f="y/Yuan:Zecheng" pid="399/6196">Zecheng Yuan</na></co>
+<co c="0"><na f="z/Zeadally:Sherali" pid="50/2675">Sherali Zeadally</na></co>
+<co c="0"><na f="z/Zeng:Chenkai" pid="344/5837">Chenkai Zeng</na></co>
+<co c="0"><na f="z/Zeng:Xiangyong" pid="53/5613">Xiangyong Zeng</na></co>
+<co c="0"><na f="z/Zhang:Shasha" pid="41/8454">Shasha Zhang</na></co>
+<co c="0"><na f="z/Zhang_0014:Yuanyuan" pid="23/6185-14">Yuanyuan Zhang 0014</na></co>
+<co c="0"><na f="z/Zhang:Yunru" pid="206/8976">Yunru Zhang</na></co>
+<co c="0" n="2"><na f="z/Zhao:Changan" pid="32/1790">Changan Zhao</na><na>Chang-An Zhao</na></co>
+<co c="0"><na f="z/Zheng:Hangcheng" pid="355/6030">Hangcheng Zheng</na></co>
+<co c="0"><na f="z/Zhou_0002:Lu" pid="56/6786-2">Lu Zhou 0002</na></co>
+<co c="0"><na f="z/Zhou:Pingchao" pid="419/0822">Pingchao Zhou</na></co>
+<co c="0"><na f="z/Zhou:Xiaotong" pid="59/2684">Xiaotong Zhou</na></co>
+<co c="0"><na f="z/Zhou_0001:Zhili" pid="91/3541-1">Zhili Zhou 0001</na></co>
+<co c="0"><na f="z/Zhu:Guocheng" pid="363/1860">Guocheng Zhu</na></co>
+<co c="0"><na f="z/Zhu:Xinjie" pid="59/10355">Xinjie Zhu</na></co>
+<co c="0"><na f="z/Zong:Xin" pid="194/6780">Xin Zong</na></co>
+<co c="0" n="2"><na f="z/Zou:JingLin" pid="273/4994">JingLin Zou</na><na>Jinglin Zou</na></co>
+<co c="0"><na f="z/Zou:Qi" pid="389/7339">Qi Zou</na></co>
+</coauthors>
+</dblpperson>

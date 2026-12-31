@@ -1,12 +1,12 @@
 <ol class="papers">
     {% for paper in include.papers %}
-    <li>
+    <li data-year="{{ paper.year | escape }}" data-series="{{ paper.dblp | split: '/' | slice: 1 | first | escape }}">
       {% assign parts = paper.citation | split: "**" %}
       <div class="metadata">
       {% if paper.arxiv %}
         <span class="venue">arXiv</span>
       {% elsif paper.category == 'Journal Articles' or paper.category == '中文论文' %}
-        {% assign year = paper.citation | split: '_, ' | last | slice: 0,4 %}
+        {% assign year = paper.year | append: '' %}
         {% if year contains '20' or year contains '19' %}<span class="venue">{{ year }}</span>{% else %}<span class="venue"><span data-en>Early access</span><span data-zh>在线发表</span></span>{% endif %}
       {% else %}
       <span class="venue">{{ paper.venue | default: parts[1] | default: paper.category | split: " " | first }}</span>
@@ -17,11 +17,12 @@
       {{ paper.authors | markdownify }}
       <div class="citation">{{ paper.citation | markdownify | remove: '<p>' | remove: '</p>' }}
       {% if paper.award %}<span class="award"><span data-en>{{ paper.award }}</span><span data-zh>{{ paper.award | replace: 'Best Student Paper', '最佳学生论文奖' | replace: 'Best Paper', '最佳论文奖' }}</span></span>{% endif %}</div>
-      {% if paper.iacr or paper.dblp or paper.eprint or paper.badges or paper.arxiv %}
+      {% if paper.doi or paper.iacr or paper.dblp or paper.eprint or paper.badges or paper.arxiv %}
       <div class="paper-links">
+        {% if paper.doi %}<a href="https://doi.org/{{ paper.doi | escape }}">DOI ↗</a>{% endif %}
         {% if paper.iacr %}<a href="https://iacr.org/cryptodb/data/paper.php?pubkey={{ paper.iacr }}">IACR ↗</a>{% endif %}
-        {% if paper.eprint %}<a href="https://eprint.iacr.org/{{ paper.eprint }}">ePrint ↗</a>{% endif %}
-        {% if paper.arxiv %}<a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv ↗</a>{% endif %}
+        {% if paper.eprint %}<a href="https://eprint.iacr.org/{{ paper.eprint | escape }}">ePrint ↗</a>{% endif %}
+        {% if paper.arxiv %}<a href="https://arxiv.org/abs/{{ paper.arxiv | escape }}">arXiv ↗</a>{% endif %}
         {% if paper.preprint_dblp %}<a href="https://dblp.org/rec/{{ paper.preprint_dblp }}">DBLP (<span data-en>preprint</span><span data-zh>预印本</span>) ↗</a>{% endif %}
         {% if paper.dblp %}
         <a href="https://dblp.org/rec/{{ paper.dblp }}">DBLP ↗</a>
