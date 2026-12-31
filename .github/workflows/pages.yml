@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install PyYAML==6.0.2
+      - run: python -m pip install PyYAML==6.0.2 beautifulsoup4==4.12.3
       - name: Build publications
         run: |
           if [ "$GITHUB_EVENT_NAME" = push ]; then
@@ -42,7 +42,7 @@ jobs:
           path: _site
       - name: Save updated bibliography
         run: |
-          git add scripts/dblp.xml _data/publications.yml
+          git add scripts/dblp.xml scripts/eprints.yml _data/publications.yml
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

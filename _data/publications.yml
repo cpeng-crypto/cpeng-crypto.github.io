@@ -32,7 +32,7 @@
   authors: Jinrong Chen, Rongmao Chen, Yi Wang, Haodong Jiang, **Cong Peng**, Xinyi Huang, Debiao He, Xiaofeng Chen
   year: 2026
   venue: ASIACRYPT
-  citation: '_Advances in Cryptology, **ASIACRYPT 2026**_: 3-35.'
+  citation: '_International Conference on the Theory and Application of Cryptology and Information Security, **ASIACRYPT 2026**_: 3-35.'
   selected: true
   iacr: 38055
   dblp: conf/asiacrypt/ChenCWJPHHC26
@@ -45,14 +45,15 @@
 
 - title: Network-Agnostic VSS with Quadratic Communication in Computational Setting
   category: Conference Papers
-  authors: Yusong Yao, Qi Feng, **Cong Peng**, Min Luo, Debiao He
+  authors: <u>Yusong Yao</u>, Qi Feng, **Cong Peng**, Min Luo, Debiao He
   year: 2026
   venue: ASIACRYPT
-  citation: '_Advances in Cryptology, **ASIACRYPT 2026**_: 515-547.'
+  citation: '_International Conference on the Theory and Application of Cryptology and Information Security, **ASIACRYPT 2026**_: 515-547.'
   selected: true
   iacr: 37898
   dblp: conf/asiacrypt/YaoFPLH26
   doi: 10.1007/978-3-032-45186-6_18
+  eprint: 2026/1993
   badges:
   - label: CCF B
     level: b
@@ -75,7 +76,7 @@
 
 - title: On the Preimage Leakage of Property-Preserving Hash
   category: Conference Papers
-  authors: Yangzhou Cao, Min Luo, **Cong Peng**, Yi Wang, Rongmao Chen, Debiao He
+  authors: <u>Yangzhou Cao</u>, Min Luo, **Cong Peng**, Yi Wang, Rongmao Chen, Debiao He
   year: 2026
   venue: PKC
   citation: '_International Conference on Practice and Theory in Public Key Cryptography, **PKC 2026**_: 401-430.'
@@ -89,7 +90,7 @@
 
 - title: 'SimdMSM: SIMD-accelerated Multi-Scalar Multiplication Framework for zkSNARKs'
   category: Conference Papers
-  authors: Rui Jiang, **Cong Peng**, Min Luo, Rongmao Chen, Debiao He
+  authors: <u>Rui Jiang</u>, **Cong Peng**, Min Luo, Rongmao Chen, Debiao He
   year: 2025
   venue: TCHES
   citation: '_IACR Transactions on Cryptographic Hardware and Embedded Systems, **TCHES 2025**_: 681-704.'
@@ -103,7 +104,7 @@
 
 - title: A Framework for Efficient Enhanced Privacy ID from Group Actions
   category: Conference Papers
-  authors: Ying Chen, Debiao He, Zijian Bao, **Cong Peng**, Min Luo
+  authors: <u>Ying Chen</u>, Debiao He, Zijian Bao, **Cong Peng**, Min Luo
   year: 2025
   venue: Inscrypt
   citation: '_International Conference on Information Security and Cryptology, **Inscrypt 2025**_: 42-61.'
@@ -117,7 +118,7 @@
 
 - title: 'MDKG: Module-Lattice-Based Distributed Key Generation'
   category: Conference Papers
-  authors: Ye Bai, Debiao He, Zhichao Yang, Min Luo, **Cong Peng**
+  authors: <u>Ye Bai</u>, Debiao He, Zhichao Yang, Min Luo, **Cong Peng**
   year: 2025
   venue: ICICS
   citation: '_International Conference on Information and Communications Security, **ICICS 2025**_: 237-256.'
@@ -148,7 +149,7 @@
   authors: Yu Dai, Debiao He, **Cong Peng**, Zhijian Yang, Chang-An Zhao
   year: 2024
   venue: ASIACRYPT
-  citation: '_Advances in Cryptology, **ASIACRYPT 2024**_: 454-485.'
+  citation: '_International Conference on the Theory and Application of Cryptology and Information Security, **ASIACRYPT 2024**_: 454-485.'
   selected: true
   iacr: 34800
   dblp: conf/asiacrypt/DaiHPYZ24
@@ -458,7 +459,7 @@
 
 - title: Efficient Module-Lattice-Based Certificateless Online/Offline Signcryption Scheme for Internet of Medical Things
   category: Journal Articles
-  authors: Ye Bai, Debiao He, Zhichao Yang, Min Luo, **Cong Peng**
+  authors: <u>Ye Bai</u>, Debiao He, Zhichao Yang, Min Luo, **Cong Peng**
   year: 2025
   citation: '_IEEE Internet of Things Journal_, 2025, 12(14): 27350-27363.'
   dblp: journals/iotj/BaiHYLP25
@@ -993,17 +994,12 @@
   - label: CCF T1
     level: a
 
-- title: 一个前向安全的基于RSA的多服务器的认证协议 (Forward-secure RSA-based Multi-server Authentication Protocol)
-  category: 中文论文
-  authors: Haorui Du, Jianhua Chen, Mingping Qi, **Cong Peng**, Qing Fan
-  year: 2019
-  citation: '_计算机科学_, 2019, 46(11A): 409-413.'
-  dblp: journals/jsjkx/DuCQPF19
-  badges:
-  - label: CCF T2
-    level: b
-    source: https://www.ccf.org.cn/ccftjgjxskwml/2025-04-08/841121.shtml
-    basis: CCF 计算领域高质量科技期刊分级目录
+- title: New Bitsliced Speed Records for AES and Rijndael-256 on ARM Cortex-M4
+  category: Preprints
+  authors: <u>Runqing Xu</u>, Debiao He, **Cong Peng**, Junhao Huang, Min Luo
+  year: 2026
+  citation: _Cryptology ePrint Archive_, Paper 2026/3429.
+  eprint: 2026/3429
 
 - title: 'Plaintext Structure Vulnerability: Robust Cipher Identification via a Distributional Randomness Fingerprint Feature Extractor'
   category: Preprints

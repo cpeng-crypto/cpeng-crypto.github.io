@@ -15,7 +15,7 @@ TCHES:
   - label: CCF B
     level: b
 ASIACRYPT:
-  name: Advances in Cryptology
+  name: International Conference on the Theory and Application of Cryptology and Information Security
   category: Conference Papers
   series:
   - conf/asiacrypt
@@ -392,6 +392,7 @@ ITC:
   - label: CCF T1
     level: a
 JSJKX:
+  hidden: true
   name: 计算机科学
   category: 中文论文
   series:

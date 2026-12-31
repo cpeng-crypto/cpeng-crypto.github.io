@@ -1,6 +1,7 @@
 (() => {
   const form = document.querySelector('#paper-filters');
-  const {query, year} = form.elements;
+  const {query, year, journalRanks} = form.elements;
+  const rankings = document.querySelectorAll('[data-journal-ranks]');
   const types = [...form.querySelectorAll('.filter-types button')];
   const status = document.querySelector('#paper-results');
   const normalize = text => text.toLowerCase().replace(/[-‐‑–*]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -36,6 +37,7 @@
   translate();
 
   function filter() {
+    for (const rank of rankings) rank.hidden = !journalRanks.checked;
     const words = normalize(query.value).split(' ');
     const counts = {'': 0};
     for (const group of groups) counts[group.id] = 0;

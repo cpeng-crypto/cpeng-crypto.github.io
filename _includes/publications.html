@@ -18,6 +18,10 @@
     {% for group in groups %}
       <button type="button" value="papers-{{ forloop.index }}" aria-pressed="false">{% include category-name.html %} <span class="count"></span></button>
     {% endfor %}
+    <label class="rank-toggle">
+      <input type="checkbox" name="journalRanks" autocomplete="off">
+      <span data-en>Show journal rankings</span><span data-zh>显示期刊等级</span>
+    </label>
   </div>
 </form>
 <div id="paper-results" role="status" hidden>

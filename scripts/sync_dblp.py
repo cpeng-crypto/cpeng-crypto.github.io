@@ -1,4 +1,4 @@
-"""Build Jekyll paper data offline, optionally refreshing the DBLP snapshot."""
+"""Build Jekyll paper data offline, optionally refreshing DBLP and IACR ePrint snapshots."""
 import argparse
 from difflib import SequenceMatcher
 from html import escape
@@ -13,6 +13,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / '_data'
 CACHE = ROOT / 'scripts/dblp.xml'
+EPRINT_CACHE = ROOT / 'scripts/eprints.yml'
+EPRINT_URL = 'https://eprint.iacr.org/search?authors=Cong+Peng'
 PID = '35/408-5'
 URL = f'https://api.dblp.org/v1/pid/{PID}.xml'
 MIN_PUBLICATION_YEAR = 2019
@@ -25,6 +27,45 @@ def read(name):
 
 def warn(message):
     print(f'::warning::{message}', file=sys.stderr)
+
+
+def fetch(url):
+    return subprocess.check_output([
+        'curl', '-fsSL', '--max-time', '35', '--retry', '2', '-A',
+        'PersonalPage/1.0 (+https://cpeng-crypto.github.io/)', url])
+
+
+def parse_eprints(raw, records, cached, overrides):
+    from bs4 import BeautifulSoup
+
+    html = BeautifulSoup(raw.decode('utf-8'), 'html.parser')
+    links = html.select('.results a.paperlink')
+    count = re.search(r'([0-9]+) results? sorted by ID', html.get_text(' ', strip=True))
+    if not links or not count or len(links) != int(count[1]):
+        raise ValueError('Incomplete IACR search results')
+    known = {a.casefold() for p in records.values() for a in p['authors']} - {'cong peng'}
+    found = {}
+    for link in links:
+        key = link.get_text(strip=True)
+        if not re.fullmatch(r'[0-9]{4}/[0-9]+', key) or link.get('href') != '/' + key:
+            raise ValueError('Invalid IACR paper number')
+        card = link.find_parent('div', class_='mb-4')
+        title = card.select_one('strong').get_text(strip=True)
+        names = card.select_one('.fst-italic').get_text()
+        authors = [' '.join(a.split()) for a in names.split(',')]
+        if not title or not all(authors):
+            raise ValueError('Incomplete IACR record ' + key)
+        if 'Cong Peng' not in authors:
+            continue
+        if key not in cached and 'eprint/' + key not in overrides and not any(
+                a.casefold() in known for a in authors):
+            warn(f'Check authors before importing ePrint {key}')
+            continue
+        found[key] = dict(title=title, authors=authors)
+    missing = cached.keys() - found.keys()
+    if missing:
+        raise ValueError('Review missing ePrint IDs: ' + ', '.join(sorted(missing)))
+    return found
 
 
 def parse(raw):
@@ -97,7 +138,7 @@ def manual_files():
         yield item
 
 
-def merge(records, manual, overrides):
+def merge(records, manual, overrides, eprints=None):
     formal, preprints = [], []
     for key, record in records.items():
         item = {**record, **overrides.get(key, {})}
@@ -124,10 +165,21 @@ def merge(records, manual, overrides):
                     hit.setdefault(field, item[field])
         else:
             formal.append(item)
+    for key, data in (eprints or {}).items():
+        options = overrides.get('eprint/' + key, {})
+        if options.get('hidden'):
+            continue
+        item = dict(data, eprint=key, year=int(key[:4]), venue='Cryptology ePrint Archive')
+        for field in ('selected', 'corresponding', 'award'):
+            if field in options:
+                item[field] = options[field]
+        preprints.append(item)
     for item in preprints:
-        hit = match(item, formal)
+        hit = next((p for p in formal if item.get('eprint') and
+                    p.get('eprint') == item['eprint']), None) or match(item, formal)
         if hit:
-            hit['preprint_dblp'] = item['dblp']
+            if item.get('dblp'):
+                hit['preprint_dblp'] = item['dblp']
             for field in ('eprint', 'arxiv', 'selected', 'award', 'corresponding'):
                 if field in item:
                     hit.setdefault(field, item[field])
@@ -167,6 +219,8 @@ def render(item, venues, series, students):
         citation = f'_{name}, **{escape(code)} {year}**_'
         if item.get('pages'):
             citation += ': ' + escape(item['pages']) + '.'
+    elif group == 'Preprints' and item.get('eprint') and not item.get('arxiv'):
+        citation = f"_Cryptology ePrint Archive_, Paper {item['eprint']}."
     else:
         details = item.get('details')
         if group == 'Preprints':
@@ -180,14 +234,14 @@ def render(item, venues, series, students):
     return paper
 
 
-def generate(records):
+def generate(records, eprints):
     venues = read('venues')
     series = {s: code for code, v in venues.items() for s in v.get('series', [])}
     students = set(read('students') or [])
     overrides = read('overrides') or {}
-    for key in overrides.keys() - records.keys():
+    for key in overrides.keys() - records.keys() - {'eprint/' + k for k in eprints}:
         warn(f'Unmatched override: {key}')
-    items = merge(records, manual_files(), overrides)
+    items = merge(records, manual_files(), overrides, eprints)
     papers = []
     for item in items:
         paper = render(item, venues, series, students)
@@ -217,11 +271,10 @@ def main():
     args = parser.parse_args()
     raw = CACHE.read_bytes()
     records = parse(raw)
+    eprints = yaml.safe_load(EPRINT_CACHE.read_text()) or {}
     if args.refresh:
         try:
-            response = subprocess.check_output([
-                'curl', '-fsSL', '--max-time', '35', '--retry', '2', '-A',
-                'PersonalPage/1.0 (+https://cpeng-crypto.github.io/)', URL])
+            response = fetch(URL)
             fresh = parse(response)
             missing = records.keys() - fresh.keys()
             if missing:
@@ -230,7 +283,13 @@ def main():
             print('DBLP refresh OK')
         except (subprocess.CalledProcessError, ET.ParseError, ValueError, KeyError, AttributeError, TypeError) as exc:
             warn(f'Using cached DBLP data: {exc}')
-    output = generate(records)
+        try:
+            eprints = parse_eprints(fetch(EPRINT_URL), records, eprints, read('overrides') or {})
+            print(f'IACR ePrint refresh OK: {len(eprints)} records')
+        except (subprocess.CalledProcessError, ValueError, AttributeError, ImportError) as exc:
+            warn(f'Using cached IACR ePrint data: {exc}')
+    output = generate(records, eprints)
+    save(EPRINT_CACHE, yaml.safe_dump(eprints, allow_unicode=True, sort_keys=False, width=500).encode())
     save(CACHE, raw.rstrip() + b'\n')
     save(DATA / 'publications.yml', output.encode())
 

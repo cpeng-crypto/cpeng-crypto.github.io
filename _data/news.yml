@@ -1,33 +1,29 @@
 # 最新的放在最前。录用消息填 date、venue、title。
 
 - date: '2026-12'
-  venue: 'IACR TCHES'
+  venue: 'IACR TCHES 2027'
   title: 'Hierarchical Bucket Aggregation for Parallel Multi-Scalar Multiplication'
 
+- date: '2026-12'
+  venue: 'PKC 2026'
+  title: 'A Generic, UC-Secure Framework for Asymmetric PAKE from aLPKE'
+
+- date: '2026-08'
+  venue: 'ASIACRYPT 2026'
+  title: 'Network-Agnostic VSS with Quadratic Communication in Computational Setting'
+
+- date: '2026-08'
+  venue: 'ASIACRYPT 2026'
+  title: 'Tighter Proofs for PKE-to-KEM Transformations Under Average-Case Decryption Error and Without γ-Spread'
+
 - date: '2026-06'
-  venue: 'IACR TCHES'
+  venue: 'IACR TCHES 2026'
   title: 'Hybrid Parallel SHA-3 and its Applications to Fiat-Shamir with Aborts Signatures'
 
 - date: '2026-04'
-  venue: 'IACR TCHES'
+  venue: 'IACR TCHES 2026'
   title: 'GPU-Accelerated DPF-Based Private Information Retrieval for Large-Scale Database'
 
 - date: '2026-02'
   venue: 'PKC 2026'
   title: 'On the Preimage Leakage of Property-Preserving Hash'
-
-- date: '2026'
-  venue: 'ACM Computing Surveys'
-  title: 'SoK: Signatures With Randomization Features'
-
-- date: '2026'
-  venue: 'IEEE TCE'
-  title: 'Identity-Based Multimodal Private Signatures and Their Applications in Anonymous Reputation Systems'
-
-- date: '2026'
-  venue: 'IEEE IoT Journal'
-  title: 'Efficient Certificateless Aggregated Signcryption Scheme With Dynamic Revocation for VANETs'
-
-- date: '2026'
-  venue: 'IEEE IoT Journal'
-  title: 'Efficient and Provably Secure Heterogeneous Aggregated Signcryption Scheme for VANETs'

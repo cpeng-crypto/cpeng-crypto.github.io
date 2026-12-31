@@ -29,7 +29,7 @@
         <a href="https://dblp.org/rec/{{ paper.dblp }}.bib">BibTeX</a>
         {% endif %}
         {% if paper.badges %}
-        <div class="ranks">
+        <div class="ranks"{% if paper.category == 'Journal Articles' or paper.category == '中文论文' %} data-journal-ranks hidden{% endif %}>
           {% for badge in paper.badges %}
           {% if badge.source %}
           <a class="rank rank-{{ badge.level }}" href="{{ badge.source | escape }}" title="{{ badge.basis | escape }}">{{ badge.label }}</a>

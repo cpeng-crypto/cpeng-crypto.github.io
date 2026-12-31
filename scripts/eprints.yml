@@ -1,0 +1,51 @@
+2026/3429:
+  title: New Bitsliced Speed Records for AES and Rijndael-256 on ARM Cortex-M4
+  authors:
+  - Runqing Xu
+  - Debiao He
+  - Cong Peng
+  - Junhao Huang
+  - Min Luo
+2026/1993:
+  title: Network-Agnostic VSS with Quadratic Communication in Computational Setting
+  authors:
+  - Yusong Yao
+  - Qi Feng
+  - Cong Peng
+  - Min Luo
+  - Debiao He
+2026/468:
+  title: Tighter Proofs for PKE-to-KEM Transformations under Average-Case Decryption Error and without $\gamma$-Spread
+  authors:
+  - Jinrong Chen
+  - Rongmao Chen
+  - Yi Wang
+  - Haodong Jiang
+  - Cong Peng
+  - Xinyi Huang
+  - Debiao He
+  - Xiaofeng Chen
+2024/1790:
+  title: Revisiting subgroup membership testing on pairing-friendly curves via the Tate pairing
+  authors:
+  - Yu Dai
+  - Debiao He
+  - Dimitri Koshelev
+  - Cong Peng
+  - Zhijian Yang
+2024/434:
+  title: Parameter-Hiding Order-Revealing Encryption without Pairings
+  authors:
+  - Cong Peng
+  - Rongmao Chen
+  - Yi Wang
+  - Debiao He
+  - Xinyi Huang
+2023/1958:
+  title: Revisiting Pairing-friendly Curves with Embedding Degrees 10 and 14
+  authors:
+  - Yu Dai
+  - Debiao He
+  - Cong Peng
+  - Zhijian Yang
+  - Chang-an Zhao

@@ -36,7 +36,13 @@
 
 ### 论文页筛选
 
-可按类别和年份组合筛选论文，也可搜索标题、作者和会议期刊。
+可按类别和年份组合筛选论文，也可搜索标题、作者和会议期刊。中英文期刊的等级与分区默认隐藏，勾选「显示期刊等级」可查看，重置后恢复隐藏。会议评级始终显示。
+
+### IACR ePrint 预印本
+
+每日同步也会查询 [IACR ePrint 作者目录](https://eprint.iacr.org/search?authors=Cong+Peng)。首次导入要求完整署名 Cong Peng 且至少有一位 DBLP 已知合作者。独著或合作者全新的记录会在日志中提示，确认后可在 `_data/overrides.yml` 添加 `eprint/2026/3429: {hidden: false}`，换成实际编号。设为 `true` 可忽略该来源的记录，已收录的 DBLP 论文仍按 DBLP 编号管理。
+
+未发表的记录进入 Preprints，正式版本匹配后只保留一篇并附 ePrint 链接。若正式版改了标题，可在正式论文的 MD 或 DBLP 单篇设置中填写 `eprint: '2026/3429'` 来关联。无需重复添加预印本，也无需编辑 [自动生成的缓存](scripts/eprints.yml)。
 
 ### 刚录用、DBLP 还没收录
 
@@ -91,7 +97,7 @@ journals/information/LanCLZLP26:
 
 首次启用时，在仓库 Settings → Pages → Build and deployment → Source 选择 **GitHub Actions**，允许工作流向 master 写入生成文件。
 
-- 每天北京时间 06:17 定时请求 DBLP。需要立刻同步时打开 Actions → Publications and Pages → Run workflow，选择 master。
+- 每天北京时间 06:17 定时请求 DBLP 和 IACR ePrint。需要立刻同步时打开 Actions → Publications and Pages → Run workflow，选择 master。
 - 推送到 master 时，使用仓库内的缓存重新生成并发布，手动添加论文无需等到第二天。
 - 接口失败、数据不完整或旧编号消失时，继续使用 [上次的快照](scripts/dblp.xml)。在 Actions 日志查看警告。若 DBLP 永久更改编号，需核对新旧记录并更新快照与对应的 overrides。
 
@@ -125,6 +131,6 @@ journals/information/LanCLZLP26:
 
 ## 本地预览
 
-安装 Ruby、Bundler 和 Python 3 后，首次运行 `python3 -m pip install PyYAML`。在仓库目录运行 `./bin/preview`，打开 [本地首页](http://localhost:4002/)。端口占用时可用 `PORT=4003 ./bin/preview`。
+安装 Ruby、Bundler 和 Python 3 后，首次运行 `python3 -m pip install PyYAML beautifulsoup4`。在仓库目录运行 `./bin/preview`，打开 [本地首页](http://localhost:4002/)。端口占用时可用 `PORT=4003 ./bin/preview`。
 
-预览启动时自动离线生成论文。修改论文源文件后，在另一终端运行 `python3 scripts/sync_dblp.py` 再刷新。加 `--refresh` 可联网更新 DBLP。修改 `_config.yml` 后按 Ctrl+C 重启预览。
+预览启动时自动离线生成论文。修改论文源文件后，在另一终端运行 `python3 scripts/sync_dblp.py` 再刷新。加 `--refresh` 可联网更新 DBLP 和 IACR ePrint。两个来源分别缓存，单个来源请求失败时继续使用它上次成功的结果。修改 `_config.yml` 后按 Ctrl+C 重启预览。
