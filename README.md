@@ -1,42 +1,68 @@
+# 彭聪 · 学术主页维护指南
 
-# Academic Pages
+在 GitHub 打开下表中的文件，点铅笔编辑，保存提交即可。也可以在本地编辑后预览，再推送到 GitHub。
 
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
+| 要改什么 | 编辑哪里 |
+| --- | --- |
+| 姓名、职称、单位、邮箱、学术链接、头像文件名 | [_config.yml](_config.yml)，照片放在 [images](images/) |
+| 简介、招生、研究方向、地址 | [about.md](_pages/about.md)，上方填双语字段，第二个 `---` 后写英文简介 |
+| 首页动态 | [news.yml](_data/news.yml) |
+| 全部论文和首页代表论文 | [publications.yml](_data/publications.yml) |
+| 课程、学术活动、荣誉 | [teaching.md](_pages/teaching.md) · [activities.md](_pages/activities.md) · [awards.md](_pages/awards.md) |
+| 简历、资源、菜单顺序 | [cv.md](_pages/cv.md) · [resources.md](_pages/resources.md) · [navigation.yml](_data/navigation.yml) |
 
-Academic Pages is a Github Pages template for academic websites.
+**通用规则**　复制相邻条目再改。按文件顺序展示，最新内容放在对应分组最前面。用空格缩进，不用 Tab。包含冒号、星号或井号的文字用单引号包住，文字中的单引号写两次。中文字段通常以 `_zh` 结尾。
 
+## 添加动态
 
-# Getting Started
+在 `_data/news.yml` 顶部任选一种写法。日期可只写年份，首页默认展开前 5 条。
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and add your content.
-1. Upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+```yaml
+- date: '2026-12'
+  text: 'Our team received a best paper award.'
+  text_zh: '团队获得最佳论文奖。'
 
-See more info at https://academicpages.github.io/
+- date: '2026-11'
+  venue: '会议或期刊简称'
+  title: '论文完整标题'
+  url: 'https://example.org/paper'
+```
 
-## Running Locally
+第二种自动生成双语录用消息，链接可省略。若论文已填 `iacr`，可用同一编号（如 `iacr: 37675`）代替 `title` 和 `url`。
 
-When you are initially working your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
+## 添加论文
 
-1. Clone the repository and made updates as detailed above.
-1. Make sure you have ruby-dev, bundler, and nodejs installed: `sudo apt install ruby-dev ruby-bundler nodejs`
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+在 `_data/publications.yml` 对应类别下复制一条。前四项必填，后面的字段按需保留。
 
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essentials gcc make`
+```yaml
+- title: 'Paper title'
+  category: 'Conference Papers'
+  authors: '<u>Student Name</u>, **Cong Peng\***'
+  citation: '_Conference Name, **PKC 2026**_'
+  selected: true
+  dblp: 'conf/pkc/记录编号'
+  badges:
+    - { label: 'CCF B', level: b }
+```
 
-# Maintenance 
+- `selected: true` 同时展示在首页，取消时删掉这一行。加粗用 `**姓名**`，通讯作者用 `\*`，学生用 `<u>姓名</u>`。
+- 类别可选 `Conference Papers`、`Journal Articles`、`中文论文`、`Preprints`。会议简称和年份放在双星号中，期刊按 `'_Journal Name_, 2026, 12(3): 1-10.'` 填写。
+- `dblp` 填 DBLP 链接中 `/rec/` 后的记录路径，去掉扩展名。可选 `iacr`、`eprint`、`arxiv`、`award`。不确定的字段直接省略。
+- 评级每行一条。颜色 `a/b/c/d` 对应 A/B/C 或 1/2/3/4 区。分区沿用中科院 2025 年大类口径，可在同一行增加 `source` 和 `basis` 注明来源和依据。
 
-Bug reports and feature requests to the template  should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
+## 添加课程、活动、获奖、履历或资源
 
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii) and additional maintainers would be welcomed.
+在对应页面的 `sections` 中找到分组，在 `rows:` 下复制一项，保留原缩进。左栏填时间或简称，右栏填名称。可选 `note`、`note_zh` 和 `url`。
 
-## Bugfixes and enhancements
+```yaml
+  - label: 'Fall 2026'
+    label_zh: '2026 年秋季'
+    name: 'Cryptography'
+    name_zh: '密码学'
+```
 
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of template to your fork as well.
+## 本地预览
 
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch.
+安装 Ruby 与 Bundler 后，在仓库目录运行 `./bin/preview`。打开 [本地首页](http://localhost:4002/)，保存后刷新。修改 `_config.yml` 后按 Ctrl+C 停止并重新启动。端口占用时可用 `PORT=4003 ./bin/preview`。
+
+日常更新无需改动 `_layouts/`、`_includes/` 和 `assets/css/home.css`。生成目录 `_site/` 和本地备份目录 `local/` 不发布。

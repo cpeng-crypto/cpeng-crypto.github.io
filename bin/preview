@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+# When RVM has already selected a gemset, use its matching Ruby.
+if [ -n "${GEM_HOME:-}" ] && [ -x "$HOME/.rvm/rubies/$(basename "$GEM_HOME" | cut -d@ -f1)/bin/ruby" ]; then
+  PATH="$HOME/.rvm/rubies/$(basename "$GEM_HOME" | cut -d@ -f1)/bin:$GEM_HOME/bin:$PATH"
+  export PATH
+fi
+bundle check >/dev/null 2>&1 || bundle install
+exec bundle exec jekyll serve --host 127.0.0.1 --port "${PORT:-4002}" "$@"

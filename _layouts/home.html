@@ -1,0 +1,89 @@
+---
+layout: academic
+---
+  <section class="wrap profile">
+    <div class="identity">
+      <h1><span data-en>{{ site.name }} <small lang="zh">{{ site.name_zh }}</small></span><span data-zh>{{ site.name_zh }} <small lang="en">{{ site.name }}</small></span></h1>
+      <div class="role"><span data-en>{{ site.author.bio }}</span><span data-zh>{{ site.author.bio_zh }}</span> <span class="dot">·</span> <span data-en>{{ site.author.employer }}</span><span data-zh>{{ site.author.employer_zh }}</span></div>
+    </div>
+    <div class="portrait">
+      <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.name }}" width="1280" height="1794">
+    </div>
+    <div class="bio">
+      <div data-en>{{ content }}</div>
+      <div data-zh lang="zh-CN"><p>{{ page.intro_zh }}</p><p>{{ page.education_zh }}</p></div>
+      <div class="links">
+        <a href="mailto:{{ site.author.email }}"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span data-en>Email</span><span data-zh>邮箱</span></a>
+        <a href="{{ site.author.googlescholar }}"><svg viewBox="0 0 24 24"><path d="m1 9 11-6 11 6-11 6zM5 12v5q7 6 14 0v-5M22 10v7"/></svg><span data-en>Google Scholar</span><span data-zh>谷歌学术</span></a>
+        <a href="{{ site.author.dblp }}">DBLP ↗</a>
+        <a href="{{ '/cv/'  | relative_url }}"><svg viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM13 2v6h6M9 12h6m-6 4h6"/></svg><span data-en>CV</span><span data-zh>简历</span></a>
+        <a href="{{ site.author.orcid }}">ORCID ↗</a>
+      </div>
+    </div>
+    <aside class="recruitment">
+      <h2><span data-en>Prospective students</span><span data-zh>招生信息</span></h2>
+      <div><span data-en>{{ page.recruitment }}</span><span data-zh>{{ page.recruitment_zh }}</span> <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></div>
+    </aside>
+  </section>
+  <section class="research" id="research-interests">
+    <div class="wrap">
+      <h2><span data-en>Research Interests</span><span data-zh>研究方向</span></h2>
+      <div class="topics">
+        {% for topic in page.interests %}
+        <article>
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            {% case topic.icon %}
+            {% when 'shield' %}<path d="M16 2 28 7v8q0 9-12 15Q4 24 4 15V7Z"/><circle cx="16" cy="14" r="3"/><path d="M16 17v5"/>
+            {% when 'curve' %}<ellipse cx="16" cy="16" rx="15" ry="6" transform="rotate(45 16 16)"/><ellipse cx="16" cy="16" rx="15" ry="6" transform="rotate(-45 16 16)"/><circle cx="16" cy="16" r="2" fill="currentColor"/>
+            {% when 'chip' %}<rect x="6" y="6" width="20" height="20" rx="3"/><rect x="11" y="11" width="10" height="10"/>{% for i in (0..3) %}<path transform="rotate({{ i | times: 90 }} 16 16)" d="M11 2v4m5-4v4m5-4v4"/>{% endfor %}
+            {% endcase %}
+          </svg>
+          <h3><span data-en>{{ topic.title }}</span><span data-zh>{{ topic.title_zh | default: topic.title }}</span></h3>
+          <p><span data-en>{{ topic.description }}</span><span data-zh>{{ topic.description_zh | default: topic.description }}</span></p>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    {% if site.data.news.size > 0 %}
+    <section id="recent-news">
+      <h2><span data-en>Recent News</span><span data-zh>最新动态</span></h2>
+      {% for item in site.data.news %}
+      {% if forloop.index == 6 %}<details><summary><span data-en>More news</span><span data-zh>更多动态</span></summary>{% endif %}
+      {% if item.text %}
+      <div class="news-item">
+        <time datetime="{{ item.date }}">{{ item.date }}:</time>
+        <div>
+          <span data-en>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}</span>
+          <span data-zh>{{ item.text_zh | default: item.text | markdownify | remove: '<p>' | remove: '</p>' }}</span>
+        </div>
+      </div>
+      {% else %}
+      {% assign title = item.title %}
+      {% assign link = item.url %}
+      {% if item.iacr %}
+        {% assign paper = site.data.publications | where: "iacr", item.iacr | first %}
+        {% assign title = paper.title %}
+        {% assign link = 'https://iacr.org/cryptodb/data/paper.php?pubkey=' | append: item.iacr %}
+      {% endif %}
+      {% capture news_title %}{% if link %}<a href="{{ link }}">{{ title | escape }}</a>{% else %}{{ title | escape }}{% endif %}{% endcapture %}
+      <div class="news-item">
+        <time datetime="{{ item.date }}">{{ item.date }}:</time>
+        <div>
+          <span data-en>Our paper titled "{{ news_title }}" is accepted by <strong>{{ item.venue }}</strong>.</span>
+          <span data-zh>论文《{{ news_title }}》被 <strong>{{ item.venue }}</strong> 录用。</span>
+        </div>
+      </div>
+      {% endif %}
+      {% if forloop.last and forloop.index > 5 %}</details>{% endif %}
+      {% endfor %}
+    </section>
+    {% endif %}
+    {% include publications.html selected=true %}
+    <section id="contact-info">
+      <h2><span data-en>Contact</span><span data-zh>联系方式</span></h2>
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      <p><span data-en>{{ page.address }}</span><span data-zh>{{ page.address_zh }}</span></p>
+    </section>
+  </div>

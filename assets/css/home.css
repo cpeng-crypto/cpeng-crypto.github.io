@@ -1,0 +1,168 @@
+:root {
+  --ink: #172f40;
+  --accent: #086d69;
+  --line: #dce6e6;
+  --muted: #50616c;
+}
+* { box-sizing: border-box }
+body { margin: 0; color: #354654; font: 17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif }
+.wrap { width: min(1080px, 88%); margin: auto }
+a { color: var(--accent); text-decoration: none }
+a:hover, .bio p a { text-decoration: underline; text-underline-offset: 4px }
+.bio p a { text-decoration-color: #a1ccc7 }
+.bio p a:hover { text-decoration-color: currentColor }
+svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round }
+h1,h2,h3 { margin: 0; color: var(--ink); line-height: 1.25 }
+h1,h2,.brand { font-family: Georgia,"Times New Roman",serif; font-weight: 500 }
+h2 { font-size: 34px; letter-spacing: -.7px }
+header { border-bottom: 1px solid var(--line) }
+#main-nav,.brand,#links,.links,.links a,.section-heading,body > footer { display: flex; align-items: center }
+#main-nav,.section-heading,body > footer { justify-content: space-between }
+#main-nav { min-height: 78px }
+.brand { color: var(--ink); gap: 11px; font-size: 24px; font-weight: 600; letter-spacing: -.6px }
+.brand svg, article svg { color: var(--accent) }
+#links { gap: clamp(18px,2.3vw,34px) }
+#links a { color: var(--ink); font-size: 15px; font-weight: 500 }
+#links a[aria-current],#links a:hover { color: var(--accent); text-decoration: underline 2px; text-underline-offset: 10px }
+button { display: none }
+.profile { display: grid; grid-template-columns: 1fr 27%; column-gap: 8%; padding-block: 50px 46px }
+h1 { font-size: clamp(50px,5vw,68px); letter-spacing: -2px }
+h1 small { font: 400 .55em "Songti SC",STSong,serif; letter-spacing: .08em; margin-left: .25em; vertical-align: .12em }
+.role { color: var(--accent); font-size: 19px; font-weight: 500; margin: 6px 0 22px }
+.role .dot { margin: 0 5px }
+.bio p { margin: 0 0 14px }
+.portrait { grid-area: 1/2/3/3; align-self: center; position: relative; margin-right: 14px }
+.portrait::before { content: ""; position: absolute; inset: -32px -32px auto auto; width: 58%; height: 50%; background: radial-gradient(#94c4bc 1px,transparent 1.4px) 0 0/12px 12px; z-index: -1 }
+.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 28%; border-radius: 8px; box-shadow: 13px 13px #dbedeb }
+.links { flex-wrap: wrap; gap: 14px 25px; margin-top: 26px }
+.links a,.section-heading a { font-size: 15px; font-weight: 600; gap: 7px }
+.links svg { width: 19px; height: 19px }
+.research { background: #f2f7f6; padding: 44px 0 50px }
+.topics { display: grid; grid-template-columns: repeat(3,1fr); gap: 5%; margin-top: 31px }
+article svg { width: 34px; height: 34px; margin-bottom: 10px }
+h3 { font-size: 19px; font-weight: 600; letter-spacing: -.35px }
+article p,.papers > li p,#contact-info p { font-size: 16px; color: var(--muted); margin: 9px 0 0; line-height: 1.6 }
+#selected-publications,#contact-info { padding: 52px 0 }
+.section-heading { flex-wrap: wrap; gap: 10px }
+.papers { list-style: none; margin: 10px 0 0; padding: 0 }
+.bio [lang], .recruitment { font-size: 16px; line-height: 1.9 }
+.recruitment { grid-column: 1/-1; margin-top: 36px; display: flex; gap: 26px; border-left: 3px solid var(--accent); padding: 15px 22px; background: #f5f8fa }
+.recruitment h2 { flex: none; font: 600 17px/1.8 sans-serif; color: var(--accent) }
+.recruitment a { white-space: nowrap }
+#recent-news { padding: 46px 0 34px; border-bottom: 1px solid var(--line) }
+#recent-news h2 { margin-bottom: 18px }
+.news-item { display: grid; grid-template-columns: 88px 1fr; gap: 18px; padding: 10px 0; font-size: 16px }
+time { font-variant-numeric: tabular-nums; color: var(--accent); font-weight: 600 }
+summary,.paper-links { color: var(--accent); font-size: 14px; font-weight: 600 }
+summary { cursor: pointer; margin-top: 12px; width: fit-content }
+.papers > li { padding: 25px 0; display: grid; grid-template-columns: 120px 1fr; gap: 18px; align-items: start }
+.venue { justify-self: start; font-size: 14px; font-weight: 600; color: var(--accent); background: #e9f4f1; padding: 2px 9px; border-radius: 4px }
+.paper-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 7px }
+.papers > li+li,#contact-info,body > footer { border-top: 1px solid var(--line) }
+.papers > li h3 { line-height: 1.4 }
+.papers > li p { margin: 5px 0 2px }
+.citation { color: var(--accent); font-size: 15px }
+.award { display: inline-block; background: #fff3d8; color: #865811; font: 600 13px/1.8 sans-serif; padding: 0 8px; border-radius: 4px; margin-left: 6px }
+#contact-info h2 { margin-bottom: 16px }
+body > footer { padding-block: 23px; font-size: 14px; color: var(--muted) }
+@media(max-width: 960px) {
+  #main-nav { flex-wrap: wrap; min-height: 65px }
+  button { display: block; background: white; color: var(--ink); border: 0; padding: 12px 0 12px 16px; font-size: 16px }
+  #links { width: 100%; flex-wrap: wrap; padding-bottom: 20px }
+  button[aria-expanded=false]+#links { display: none }
+  .profile { column-gap: 6%; padding-block: 46px }
+  .portrait { margin-right: 0 }
+  .topics { gap: 3% }
+}
+@media(max-width: 760px) {
+  body { font-size: 16px }
+  .profile { grid-template-columns: 1fr 25%; align-items: center; row-gap: 30px; padding-block: 38px }
+  .portrait { grid-area: 1/2 }
+  .portrait::before { inset: -13px -13px auto auto }
+  .portrait img { box-shadow: 6px 6px #dbedeb }
+  .bio { grid-column: 1/-1 }
+  h1 { font-size: clamp(29px,7vw,46px); letter-spacing: -1px }
+  .role { font-size: 15px; margin: 6px 0 0; line-height: 1.5 }
+  .role .dot { display: block; font-size: 0 }
+  .links { gap: 12px 18px }
+  .topics { grid-template-columns: 1fr; gap: 26px }
+  article { position: relative; padding-left: 44px }
+  article svg { position: absolute; left: 0; width: 29px; height: 29px }
+  h2 { font-size: 29px }
+  h3 { font-size: 18px }
+  .research,#selected-publications,#contact-info { padding-block: 34px }
+  .recruitment { display: block; margin-top: 0; padding: 12px 16px }
+  .recruitment h2 { margin-bottom: 4px }
+  #recent-news { padding-block: 32px }
+  .news-item,.papers > li { grid-template-columns: 1fr; gap: 5px }
+  .papers > li { gap: 12px }
+}
+
+html[lang=en] [data-zh], html[lang=zh-CN] [data-en] { display: none }
+#language {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent);
+  background: transparent;
+  border: 1px solid #b7d4cf;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font: 500 14px/1.3 sans-serif;
+  cursor: pointer;
+}
+#language:hover { background: #e9f4f1 }
+html[lang=zh-CN] h1 { letter-spacing: .04em }
+html[lang=zh-CN] h1 small { font-family: Georgia,serif; letter-spacing: 0 }
+html[lang=zh-CN] h2 { font-family: inherit; font-size: 27px; font-weight: 600 }
+html[lang=zh-CN] .recruitment h2 { font-size: 17px }
+@media (min-width:961px) {
+  #language { order: 1 }
+  #links { margin-left: auto; margin-right: 25px }
+}
+@media (max-width:960px) {
+  #language { margin-left: auto }
+}
+@media (max-width:420px) {
+  .brand { font-size: 18px; gap: 5px }
+  .brand svg { width: 25px }
+  #language { padding: 6px; gap: 4px }
+  #language + button { padding-left: 8px; font-size: 14px }
+}
+
+/* Interior pages */
+body { min-height: 100vh; display: flex; flex-direction: column }
+main { flex: 1; min-width: 0 }
+.inner { padding-block: 52px 80px; overflow-wrap: anywhere }
+.page-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-bottom: 26px; border-bottom: 1px solid var(--line) }
+.page-heading a,.jump { font-size: 15px; font-weight: 600 }
+.inner h1 { font-size: clamp(36px,4.5vw,52px); letter-spacing: -1px }
+html[lang=zh-CN] .inner h1 { font: 600 clamp(30px,4vw,42px)/1.3 sans-serif; letter-spacing: .035em }
+.records,.catalog { margin-top: 42px }
+.records h2,.catalog h2 { margin-bottom: 12px; font-size: 29px }
+.record { display: grid; grid-template-columns: 23% 1fr; gap: 22px; align-items: baseline; padding: 23px 0 }
+.record + .record { border-top: 1px solid var(--line) }
+.record h3 { font-size: 18px; line-height: 1.5 }
+.record p { margin: 4px 0 0; color: var(--muted); font-size: 16px }
+.record a { color: var(--ink) }
+.record a:hover { color: var(--accent) }
+.label { color: var(--accent); font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums }
+.paper-key { margin: 20px 0; color: var(--muted); font-size: 15px }
+.jump,.directory { display: flex; flex-wrap: wrap; gap: 12px 28px; padding: 18px 22px; background: #f2f7f6; border-radius: 6px }
+.directory { margin: 24px 0 }
+.catalog { scroll-margin-top: 24px }
+.metadata { display: flex; flex-wrap: wrap; align-items: center; gap: 6px }
+.ranks { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto }
+.rank { color: #475569; background: #edf1f5; font-size: 13px; padding: 1px 9px; border-radius: 4px; white-space: nowrap }
+.rank-a { color: #993513; background: #ffeadb }
+.rank-b { color: #214f9c; background: #e6efff }
+.rank-c { color: #116248; background: #def4e9 }
+.inner > div[markdown] :is(h2,h3),.inner > div[data-zh] :is(h2,h3),.inner > div[data-en] :is(h2,h3) { margin-top: 32px }
+@media (max-width:760px) {
+  .inner { padding-block: 32px 50px }
+  .page-heading { padding-bottom: 18px }
+  .record { grid-template-columns: 1fr; gap: 6px; padding: 18px 0 }
+  .records,.catalog { margin-top: 30px }
+  .records h2,.catalog h2,html[lang=zh-CN] .inner h2 { font-size: 24px }
+  .jump,.directory { gap: 8px 20px; padding: 14px }
+}

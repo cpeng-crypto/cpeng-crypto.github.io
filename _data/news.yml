@@ -1,0 +1,27 @@
+# 按时间倒序。date 填录用年月 'YYYY-MM'，未知月份只写年份。
+# 已收录的 IACR 论文填写 iacr 编号即可，其他论文填写 title 和可选的 url。
+- date: '2026-04'
+  venue: IACR TCHES
+  iacr: 37675
+- date: '2026-02'
+  iacr: 36711
+  venue: PKC 2026
+- date: '2026'
+  venue: ACM Computing Surveys
+  title: 'SoK: Signatures With Randomization Features'
+  url: https://dblp.org/rec/journals/csur/LiuHBPN26
+- date: '2026'
+  venue: IACR TCHES
+  iacr: 38134
+- date: '2026'
+  venue: IEEE TCE
+  title: Identity-Based Multimodal Private Signatures and Their Applications in Anonymous Reputation Systems
+  url: https://dblp.org/rec/journals/tce/WangPZZ26
+- date: '2026'
+  venue: IEEE IoT Journal
+  title: Efficient Certificateless Aggregated Signcryption Scheme With Dynamic Revocation for VANETs
+  url: https://dblp.org/rec/journals/iotj/WangPJ26
+- date: '2026'
+  venue: IEEE IoT Journal
+  title: Efficient and Provably Secure Heterogeneous Aggregated Signcryption Scheme for VANETs
+  url: https://dblp.org/rec/journals/iotj/WangJP26

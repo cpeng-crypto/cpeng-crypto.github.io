@@ -1,78 +1,34 @@
 ---
-layout: archive
-title: "CV"
+layout: section
+title: Curriculum Vitae
+title_zh: 个人简历
 permalink: /cv/
-author_profile: true
 redirect_from:
-  - /resume
+- /resume
+sections:
+- title: Academic appointments
+  title_zh: 工作经历
+  rows:
+  - label: 2021.08 – Present
+    label_zh: 2021.08 至今
+    name: Associate Professor, Wuhan University
+    name_zh: 武汉大学副教授
+    note: School of Cyber Science and Engineering
+    note_zh: 国家网络安全学院
+    url: https://cse.whu.edu.cn/
+- title: Education
+  title_zh: 教育经历
+  rows:
+  - label: 2018.09 – 2021.08
+    name: Ph.D. in Applied Mathematics, Wuhan University
+    name_zh: 武汉大学应用数学博士
+    note: 'School of Mathematics and Statistics · Advisors: Jianhua Chen and Debiao He'
+    note_zh: 数学与统计学院 · 导师：陈建华、何德彪
+    url: https://maths.whu.edu.cn/
+  - label: 2006.09 – 2013.06
+    name: B.S. and M.S. in Applied Mathematics, Wuhan University
+    name_zh: 武汉大学应用数学学士、硕士
+    note: 'School of Mathematics and Statistics · Advisor: Jianhua Chen'
+    note_zh: 数学与统计学院 · 导师：陈建华
+    url: https://maths.whu.edu.cn/
 ---
-
-{% include base_path %}
-
-
----
-## Working Experience
-
-- 2021.08 - Present: Associate Professor, [School of Cyber Science and Engineering](https://cse.whu.edu.cn/), Wuhan University
-
----
-## Education
-
-- 2018.09 - 2021.08: [School of Mathematics and Statistics](https://maths.whu.edu.cn/), Wuhan University, Ph.D. in Applied Mathematics (Advisor Jianhua Chen and Debiao He)
-- 2006.09 - 2013.06: [School of Mathematics and Statistics](https://maths.whu.edu.cn/), Wuhan University, B.S. and M.s. in Applied Mathematics (Advisor Jianhua Chen)
-
-
-<!-- 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
-
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * Github University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams -->

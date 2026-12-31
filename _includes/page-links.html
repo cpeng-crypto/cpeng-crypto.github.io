@@ -1,0 +1,5 @@
+<div class="directory">
+  {% for item in site.data.navigation.main %}
+    <a href="{{ item.url | relative_url }}"><span data-en>{{ item.title }}</span><span data-zh>{{ item.title_zh }}</span> →</a>
+  {% endfor %}
+</div>

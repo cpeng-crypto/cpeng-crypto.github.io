@@ -1,0 +1,33 @@
+---
+layout: academic
+---
+<div class="wrap inner">
+  <div class="page-heading">
+    <h1><span data-en>{{ page.title }}</span><span data-zh>{{ page.title_zh | default: page.title }}</span></h1>
+    {% if page.permalink == '/publications/' %}
+      <div class="links">
+      <a href="{{ site.author.dblp }}">DBLP ↗</a>
+      <a href="{{ site.author.googlescholar }}"><span data-en>Google Scholar</span><span data-zh>谷歌学术</span> ↗</a>
+      </div>
+    {% endif %}
+  </div>
+  {{ content }}
+  {% for group in page.sections %}
+    <section class="records">
+      <h2><span data-en>{{ group.title }}</span><span data-zh>{{ group.title_zh }}</span></h2>
+      {% for row in group.rows %}
+        <div class="record">
+          <div class="label"><span data-en>{{ row.label }}</span><span data-zh>{{ row.label_zh | default: row.label }}</span></div>
+          <div>
+            <h3>
+              {% if row.url %}<a href="{{ row.url }}">{% endif %}
+              <span data-en>{{ row.name }}</span><span data-zh>{{ row.name_zh | default: row.name }}</span>
+              {% if row.url %} ↗</a>{% endif %}
+            </h3>
+            {% if row.note %}<p><span data-en>{{ row.note }}</span><span data-zh>{{ row.note_zh | default: row.note }}</span></p>{% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    </section>
+  {% endfor %}
+</div>
